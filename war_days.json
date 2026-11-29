@@ -907,7 +907,7 @@
       }
     },
     "3": {
-      "updated": "2026-11-28T22:52:19Z",
+      "updated": "2026-11-29T03:49:34Z",
       "players": {
         "#PG9VYL0PG": {
           "name": "jojo",
@@ -1189,15 +1189,15 @@
           "base": 5,
           "decks": 0
         },
-        "#UYPQ2JU": {
-          "name": "THE KING 37",
-          "base": 5,
-          "decks": 0
-        },
         "#V882JC088": {
           "name": "Teddaren",
           "base": 4,
           "decks": 0
+        },
+        "#UYPQ2JU": {
+          "name": "THE KING 37",
+          "base": 5,
+          "decks": 4
         },
         "#QJ920VG2C": {
           "name": "isak",
@@ -1208,11 +1208,6 @@
           "name": "chost_man10",
           "base": 3,
           "decks": 2
-        },
-        "#98YUVC8": {
-          "name": "Oskar :)",
-          "base": 8,
-          "decks": 0
         },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
@@ -1237,11 +1232,6 @@
         "#GYJVQYR": {
           "name": "Adam",
           "base": 8,
-          "decks": 0
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 6,
           "decks": 0
         },
         "#YPCURPPY2": {
@@ -1304,6 +1294,11 @@
           "base": 8,
           "decks": 4
         },
+        "#98YUVC8": {
+          "name": "Oskar :)",
+          "base": 8,
+          "decks": 4
+        },
         "#G0JQ08299": {
           "name": "Tren 9",
           "base": 8,
@@ -1357,6 +1352,11 @@
         "#URUQ09LVG": {
           "name": "wisely",
           "base": 8,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 6,
           "decks": 4
         },
         "#20VYLRPCYG": {

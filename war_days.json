@@ -1552,7 +1552,7 @@
         "#CPCLGY0R": {
           "name": "AMAMAMAMEOJ",
           "base": 0,
-          "decks": 0
+          "decks": 3
         },
         "#VLGLYPQYC": {
           "name": "Teddol",
@@ -1682,7 +1682,7 @@
         "#UYPQ2JU": {
           "name": "THE KING 37",
           "base": 9,
-          "decks": 0
+          "decks": 1
         },
         "#2L8V08QLL": {
           "name": "Bossebus123",
@@ -1702,7 +1702,7 @@
         "#2JC8C9VVP": {
           "name": "iron m",
           "base": 8,
-          "decks": 0
+          "decks": 4
         },
         "#V882JC088": {
           "name": "Teddaren",
@@ -1717,12 +1717,12 @@
         "#98YUVC8": {
           "name": "Oskar :)",
           "base": 12,
-          "decks": 0
+          "decks": 3
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
           "base": 12,
-          "decks": 1
+          "decks": 4
         },
         "#YPCURPPY2": {
           "name": "BullyMeILLc|_|M",
@@ -1802,7 +1802,7 @@
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#9RCR2QQQJ": {
           "name": "Zer0",
@@ -1817,7 +1817,7 @@
         "#URUQ09LVG": {
           "name": "wisely",
           "base": 12,
-          "decks": 2
+          "decks": 4
         },
         "#CVYL9CR92": {
           "name": "A19",
@@ -1871,5 +1871,7 @@
         }
       }
     }
-  }
+  },
+  "finished": true,
+  "seasonId": 138
 }

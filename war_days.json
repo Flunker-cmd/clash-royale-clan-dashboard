@@ -1377,7 +1377,7 @@
       }
     },
     "4": {
-      "updated": "2026-11-29T21:50:47Z",
+      "updated": "2026-11-30T03:33:32Z",
       "players": {
         "#PG9VYL0PG": {
           "name": "jojo",
@@ -1574,6 +1574,11 @@
           "base": 0,
           "decks": 0
         },
+        "#9LC0PV9R9": {
+          "name": "Sharpness 1000",
+          "base": 0,
+          "decks": 0
+        },
         "#UVGYYY2C2": {
           "name": "iiuyadd",
           "base": 0,
@@ -1759,11 +1764,6 @@
           "base": 12,
           "decks": 4
         },
-        "#URUQ09LVG": {
-          "name": "wisely",
-          "base": 12,
-          "decks": 0
-        },
         "#P2VVLPGUJ": {
           "name": "Gabro",
           "base": 8,
@@ -1814,9 +1814,9 @@
           "base": 12,
           "decks": 4
         },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 10,
+        "#URUQ09LVG": {
+          "name": "wisely",
+          "base": 12,
           "decks": 2
         },
         "#CVYL9CR92": {
@@ -1847,6 +1847,11 @@
         "#U2YJV2R2G": {
           "name": "Hejhadi1",
           "base": 12,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 10,
           "decks": 4
         },
         "#20VYLRPCYG": {

@@ -2,6 +2,14 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-04T22:38:09Z",
+      "type": "promoted",
+      "tag": "#V882JC088",
+      "name": "Teddaren",
+      "from": "member",
+      "to": "elder"
+    },
+    {
       "date": "2026-12-04T15:05:55Z",
       "type": "demoted",
       "tag": "#V882JC088",
@@ -2121,13 +2129,6 @@
       "type": "left",
       "tag": "#P0UGQVLV0",
       "name": "Allahuakbar",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-20T12:54:56Z",
-      "type": "joined",
-      "tag": "#CVYL9CR92",
-      "name": "A19",
       "role": "member"
     }
   ]

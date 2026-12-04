@@ -2,6 +2,63 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "demoted",
+      "tag": "#V882JC088",
+      "name": "Teddaren",
+      "from": "elder",
+      "to": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#CQY0VQULU",
+      "name": "Amin",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#UYPQ2JU",
+      "name": "THE KING 37",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#208YRGPGJQ",
+      "name": "Unc Geo",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#VU8YRC9GC",
+      "name": "call me papi",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#U9CPVGUUV",
+      "name": "diesel Aron",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#UVGYYY2C2",
+      "name": "iiuyadd",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-04T15:05:55Z",
+      "type": "left",
+      "tag": "#RJQ2JY0Y2",
+      "name": "lgirt",
+      "role": "member"
+    },
+    {
       "date": "2026-12-04T06:08:08Z",
       "type": "joined",
       "tag": "#URGGLLCQ9",
@@ -2071,27 +2128,6 @@
       "type": "joined",
       "tag": "#CVYL9CR92",
       "name": "A19",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-20T02:07:22Z",
-      "type": "left",
-      "tag": "#VGVULCCVG",
-      "name": "ALDO PY",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-19T21:52:46Z",
-      "type": "left",
-      "tag": "#YQPGRYYJY",
-      "name": "ANCEVSKI",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-19T19:43:16Z",
-      "type": "joined",
-      "tag": "#YQPGRYYJY",
-      "name": "ANCEVSKI",
       "role": "member"
     }
   ]

@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-05T14:32:10Z",
+      "type": "joined",
+      "tag": "#VYVQVPYUL",
+      "name": "bob",
+      "role": "member"
+    },
+    {
       "date": "2026-12-04T22:38:09Z",
       "type": "promoted",
       "tag": "#V882JC088",
@@ -2122,13 +2129,6 @@
       "type": "joined",
       "tag": "#20R88QU2JV",
       "name": "10-w",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-20T16:36:24Z",
-      "type": "left",
-      "tag": "#P0UGQVLV0",
-      "name": "Allahuakbar",
       "role": "member"
     }
   ]

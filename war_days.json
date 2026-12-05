@@ -547,7 +547,7 @@
       }
     },
     "2": {
-      "updated": "2026-12-04T22:38:09Z",
+      "updated": "2026-12-05T04:30:44Z",
       "players": {
         "#98YUVC8": {
           "name": "Oskar :)",
@@ -934,11 +934,6 @@
           "base": 4,
           "decks": 0
         },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 4,
-          "decks": 0
-        },
         "#VJ9GP8UJ8": {
           "name": "amj",
           "base": 4,
@@ -949,16 +944,6 @@
           "base": 0,
           "decks": 4
         },
-        "#2G9PV0LQ0": {
-          "name": "Thabet",
-          "base": 4,
-          "decks": 0
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 4,
-          "decks": 0
-        },
         "#P2VVLPGUJ": {
           "name": "Gabro",
           "base": 4,
@@ -966,11 +951,6 @@
         },
         "#9RCR2QQQJ": {
           "name": "Zer0",
-          "base": 4,
-          "decks": 0
-        },
-        "#20CRLUGCP9": {
-          "name": "BjalkenX",
           "base": 4,
           "decks": 0
         },
@@ -1019,6 +999,11 @@
           "base": 4,
           "decks": 4
         },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 4,
+          "decks": 2
+        },
         "#J2R9RRRG": {
           "name": "N3lson",
           "base": 4,
@@ -1026,6 +1011,11 @@
         },
         "#8LUY80VVG": {
           "name": "fritzl",
+          "base": 4,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
           "base": 4,
           "decks": 4
         },
@@ -1064,8 +1054,18 @@
           "base": 4,
           "decks": 4
         },
+        "#20CRLUGCP9": {
+          "name": "BjalkenX",
+          "base": 4,
+          "decks": 4
+        },
         "#U2YJV2R2G": {
           "name": "Hejhadi1",
+          "base": 4,
+          "decks": 4
+        },
+        "#2G9PV0LQ0": {
+          "name": "Thabet",
           "base": 4,
           "decks": 4
         },

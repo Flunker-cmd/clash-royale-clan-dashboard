@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-06T13:44:33Z",
+      "type": "joined",
+      "tag": "#20P0Q0UGP2",
+      "name": "TUGGUMMITAPE",
+      "role": "member"
+    },
+    {
       "date": "2026-12-06T04:03:41Z",
       "type": "joined",
       "tag": "#Q8Q0QQ9JY",
@@ -2120,14 +2127,6 @@
       "type": "promoted",
       "tag": "#2G9PV0LQ0",
       "name": "Thabet",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-20T22:00:39Z",
-      "type": "promoted",
-      "tag": "#20U2C9QLGG",
-      "name": "Wader",
       "from": "member",
       "to": "elder"
     }

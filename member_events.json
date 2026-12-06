@@ -2,6 +2,20 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-06T21:58:04Z",
+      "type": "joined",
+      "tag": "#UC2LCCYCY",
+      "name": "hoo",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-06T21:58:04Z",
+      "type": "left",
+      "tag": "#9RCR2QQQJ",
+      "name": "Zer0",
+      "role": "member"
+    },
+    {
       "date": "2026-12-06T13:44:33Z",
       "type": "joined",
       "tag": "#20P0Q0UGP2",
@@ -2111,22 +2125,6 @@
       "type": "promoted",
       "tag": "#P2VVLPGUJ",
       "name": "Gabro",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-20T22:00:39Z",
-      "type": "promoted",
-      "tag": "#20929PYR0",
-      "name": "Reavy",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-20T22:00:39Z",
-      "type": "promoted",
-      "tag": "#2G9PV0LQ0",
-      "name": "Thabet",
       "from": "member",
       "to": "elder"
     }

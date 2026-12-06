@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-06T04:03:41Z",
+      "type": "joined",
+      "tag": "#Q8Q0QQ9JY",
+      "name": "sariya",
+      "role": "member"
+    },
+    {
       "date": "2026-12-05T14:32:10Z",
       "type": "joined",
       "tag": "#VYVQVPYUL",
@@ -2123,13 +2130,6 @@
       "name": "Wader",
       "from": "member",
       "to": "elder"
-    },
-    {
-      "date": "2026-09-20T19:09:31Z",
-      "type": "joined",
-      "tag": "#20R88QU2JV",
-      "name": "10-w",
-      "role": "member"
     }
   ]
 }

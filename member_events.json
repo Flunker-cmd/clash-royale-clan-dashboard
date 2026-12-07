@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-07T15:48:09Z",
+      "type": "joined",
+      "tag": "#V099VVPGU",
+      "name": "DTMW⚡⚡",
+      "role": "member"
+    },
+    {
       "date": "2026-12-06T21:58:04Z",
       "type": "joined",
       "tag": "#UC2LCCYCY",
@@ -2119,14 +2126,6 @@
       "tag": "#20R88QU2JV",
       "name": "10-w",
       "role": "member"
-    },
-    {
-      "date": "2026-09-20T22:00:39Z",
-      "type": "promoted",
-      "tag": "#P2VVLPGUJ",
-      "name": "Gabro",
-      "from": "member",
-      "to": "elder"
     }
   ]
 }

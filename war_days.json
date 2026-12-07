@@ -2042,7 +2042,7 @@
         "#2JC8C9VVP": {
           "name": "iron m",
           "base": 8,
-          "decks": 1
+          "decks": 3
         },
         "#CVYL9CR92": {
           "name": "A19",
@@ -2077,12 +2077,12 @@
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
           "base": 12,
-          "decks": 1
+          "decks": 4
         },
         "#J2R9RRRG": {
           "name": "N3lson",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#QJ920VG2C": {
           "name": "isak",
@@ -2092,7 +2092,7 @@
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#PPUUULVU2": {
           "name": "Julia",
@@ -2107,7 +2107,7 @@
         "#20U2C9QLGG": {
           "name": "Wader",
           "base": 12,
-          "decks": 3
+          "decks": 4
         },
         "#8LUY80VVG": {
           "name": "fritzl",
@@ -2211,5 +2211,7 @@
         }
       }
     }
-  }
+  },
+  "finished": true,
+  "seasonId": 138
 }

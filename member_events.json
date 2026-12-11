@@ -2,6 +2,27 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-11T00:23:58Z",
+      "type": "joined",
+      "tag": "#RYR00CYUR",
+      "name": "Roda_gubben",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-11T00:23:58Z",
+      "type": "joined",
+      "tag": "#Q8GPGGRLG",
+      "name": "oe4838",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-11T00:23:58Z",
+      "type": "joined",
+      "tag": "#QVJJ8Q99",
+      "name": "ᴛᴡɪᴄᴇツ",
+      "role": "member"
+    },
+    {
       "date": "2026-12-09T02:47:05Z",
       "type": "joined",
       "tag": "#PVCVQYJ0",
@@ -2103,29 +2124,6 @@
       "tag": "#YUPUC08GY",
       "name": "Edwin",
       "role": "member"
-    },
-    {
-      "date": "2026-09-22T00:21:01Z",
-      "type": "joined",
-      "tag": "#YYPLRPUVG",
-      "name": "Fisken lidström",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-22T00:21:01Z",
-      "type": "promoted",
-      "tag": "#8UPLQ90YQ",
-      "name": "Viggen\\\\",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-22T00:21:01Z",
-      "type": "promoted",
-      "tag": "#J98C09980",
-      "name": "noodlefood",
-      "from": "member",
-      "to": "elder"
     }
   ]
 }

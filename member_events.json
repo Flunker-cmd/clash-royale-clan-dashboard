@@ -2,6 +2,28 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-13T01:20:02Z",
+      "type": "demoted",
+      "tag": "#V882JC088",
+      "name": "Teddaren",
+      "from": "elder",
+      "to": "member"
+    },
+    {
+      "date": "2026-12-13T01:20:02Z",
+      "type": "joined",
+      "tag": "#PLPR0UPC9",
+      "name": "luckzter",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-13T01:20:02Z",
+      "type": "joined",
+      "tag": "#VRRRPCP9Q",
+      "name": "stanley.kucinsk",
+      "role": "member"
+    },
+    {
       "date": "2026-12-11T16:35:36Z",
       "type": "left",
       "tag": "#V099VVPGU",
@@ -2102,27 +2124,6 @@
       "type": "left",
       "tag": "#298LRCRQL",
       "name": "pro_master_88",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-23T17:32:25Z",
-      "type": "joined",
-      "tag": "#LGLPY8U2V",
-      "name": "CallMeLucky",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-23T17:32:25Z",
-      "type": "joined",
-      "tag": "#GR082CLLR",
-      "name": "Chipspojken",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-23T12:23:42Z",
-      "type": "left",
-      "tag": "#YYPLRPUVG",
-      "name": "Fisken lidström",
       "role": "member"
     }
   ]

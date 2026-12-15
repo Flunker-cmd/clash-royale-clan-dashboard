@@ -877,7 +877,7 @@
         "#2JC8C9VVP": {
           "name": "iron m",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#YPCURPPY2": {
           "name": "BullyMeILLc|_|M",
@@ -887,7 +887,7 @@
         "#2G9PV0LQ0": {
           "name": "Thabet",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#U2YJV2R2G": {
           "name": "Hejhadi1",
@@ -922,7 +922,7 @@
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#VCYPG98JG": {
           "name": "OGDUNEDAN",
@@ -1026,5 +1026,7 @@
         }
       }
     }
-  }
+  },
+  "finished": true,
+  "seasonId": 139
 }

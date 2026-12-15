@@ -2,6 +2,20 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-15T21:53:02Z",
+      "type": "joined",
+      "tag": "#2GJ9C20G",
+      "name": "Doze",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-15T21:53:02Z",
+      "type": "joined",
+      "tag": "#UCUPCJ2Q0",
+      "name": "sarachino123",
+      "role": "member"
+    },
+    {
       "date": "2026-12-15T02:15:24Z",
       "type": "left",
       "tag": "#PRCL80GYV",
@@ -2110,20 +2124,6 @@
       "type": "left",
       "tag": "#JGUQJJVYG",
       "name": "Ali.",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-25T14:15:48Z",
-      "type": "left",
-      "tag": "#LGLPY8U2V",
-      "name": "CallMeLucky",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-25T14:15:48Z",
-      "type": "left",
-      "tag": "#GR082CLLR",
-      "name": "Chipspojken",
       "role": "member"
     }
   ]

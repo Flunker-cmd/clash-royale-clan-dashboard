@@ -2,6 +2,35 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-16T09:53:30Z",
+      "type": "left",
+      "tag": "#VRRRPCP9Q",
+      "name": "stanley.kucinsk",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-16T09:53:30Z",
+      "type": "left",
+      "tag": "#CC2VVUGGJ",
+      "name": "xi jingping",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-16T09:53:30Z",
+      "type": "left",
+      "tag": "#QVJJ8Q99",
+      "name": "ᴛᴡɪᴄᴇツ",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-16T09:53:30Z",
+      "type": "promoted",
+      "tag": "#CVGCRRCR2",
+      "name": "Nnea",
+      "from": "member",
+      "to": "elder"
+    },
+    {
       "date": "2026-12-15T21:53:02Z",
       "type": "joined",
       "tag": "#2GJ9C20G",
@@ -2096,34 +2125,6 @@
       "type": "joined",
       "tag": "#L2GJPVJC2",
       "name": "nyberg",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-26T15:17:37Z",
-      "type": "left",
-      "tag": "#J0C00RGVP",
-      "name": "bruh",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-26T11:54:56Z",
-      "type": "joined",
-      "tag": "#JVGPJJJUV",
-      "name": "Chicken man",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-25T22:02:13Z",
-      "type": "joined",
-      "tag": "#VYPLJG9U9",
-      "name": "xavix",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-25T14:15:48Z",
-      "type": "left",
-      "tag": "#JGUQJJVYG",
-      "name": "Ali.",
       "role": "member"
     }
   ]

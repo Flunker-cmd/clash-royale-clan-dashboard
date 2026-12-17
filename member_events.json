@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-17T08:37:28Z",
+      "type": "joined",
+      "tag": "#20LL9CJP0R",
+      "name": "Awokes",
+      "role": "member"
+    },
+    {
       "date": "2026-12-16T09:53:30Z",
       "type": "left",
       "tag": "#VRRRPCP9Q",
@@ -2118,13 +2125,6 @@
       "type": "joined",
       "tag": "#VGV28R0GQ",
       "name": "bot 1",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-26T15:17:37Z",
-      "type": "joined",
-      "tag": "#L2GJPVJC2",
-      "name": "nyberg",
       "role": "member"
     }
   ]

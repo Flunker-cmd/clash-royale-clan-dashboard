@@ -275,7 +275,7 @@
         "repairPoints": 0,
         "boatAttacks": 0,
         "decksUsed": 0,
-        "decksUsedToday": 0
+        "decksUsedToday": 4
       },
       {
         "tag": "#QVJJ8Q99",
@@ -289,6 +289,15 @@
       {
         "tag": "#20P0Q0UGP2",
         "name": "TUGGUMMITAPE",
+        "fame": 0,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 0,
+        "decksUsedToday": 0
+      },
+      {
+        "tag": "#20LL9CJP0R",
+        "name": "Awokes",
         "fame": 0,
         "repairPoints": 0,
         "boatAttacks": 0,
@@ -656,7 +665,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#29R80PPC8",
@@ -962,7 +971,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 2
         },
         {
           "tag": "#YU29LVVC9",
@@ -1315,7 +1324,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#822C0JRCU",
@@ -1441,7 +1450,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#202QG9RP0",
@@ -2887,7 +2896,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#QVJJ8Q99",
@@ -2901,6 +2910,15 @@
         {
           "tag": "#20P0Q0UGP2",
           "name": "TUGGUMMITAPE",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0,
+          "decksUsedToday": 0
+        },
+        {
+          "tag": "#20LL9CJP0R",
+          "name": "Awokes",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,

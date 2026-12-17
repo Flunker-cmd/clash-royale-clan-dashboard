@@ -1,38 +1,22 @@
 {
-  "#CJLPGJ2CY": {
-    "name": "BRUNO",
-    "role": "elder"
-  },
   "#CQCUPGGG": {
     "name": "Bjögga",
     "role": "coLeader"
-  },
-  "#G0JQ08299": {
-    "name": "Tren 9",
-    "role": "elder"
-  },
-  "#UVJU8Q90V": {
-    "name": "WilliR5",
-    "role": "elder"
-  },
-  "#VGPYCR0JG": {
-    "name": "Rasse08;)",
-    "role": "member"
-  },
-  "#P0CV8LUY": {
-    "name": "Gideon",
-    "role": "elder"
-  },
-  "#QJ920VG2C": {
-    "name": "isak",
-    "role": "member"
   },
   "#U2YJV2R2G": {
     "name": "Hejhadi1",
     "role": "member"
   },
-  "#2L8V08QLL": {
-    "name": "Bossebus123",
+  "#UVJU8Q90V": {
+    "name": "WilliR5",
+    "role": "elder"
+  },
+  "#P0CV8LUY": {
+    "name": "Gideon",
+    "role": "elder"
+  },
+  "#VGPYCR0JG": {
+    "name": "Rasse08;)",
     "role": "member"
   },
   "#8VV8GGGPY": {
@@ -43,8 +27,24 @@
     "name": "Julia",
     "role": "elder"
   },
+  "#2L8V08QLL": {
+    "name": "Bossebus123",
+    "role": "member"
+  },
+  "#CJLPGJ2CY": {
+    "name": "BRUNO",
+    "role": "elder"
+  },
   "#RUV8V8GVR": {
     "name": "MEGABAENIS",
+    "role": "elder"
+  },
+  "#QJ920VG2C": {
+    "name": "isak",
+    "role": "member"
+  },
+  "#G0JQ08299": {
+    "name": "Tren 9",
     "role": "elder"
   },
   "#VJ9GP8UJ8": {
@@ -55,10 +55,6 @@
     "name": "A19",
     "role": "elder"
   },
-  "#PRVR9J9": {
-    "name": "Limpan",
-    "role": "elder"
-  },
   "#8CVLPV9YR": {
     "name": "Piggelin",
     "role": "elder"
@@ -66,6 +62,10 @@
   "#8LUY80VVG": {
     "name": "fritzl",
     "role": "member"
+  },
+  "#PRVR9J9": {
+    "name": "Limpan",
+    "role": "elder"
   },
   "#20VYLRPCYG": {
     "name": "OG27",
@@ -131,13 +131,13 @@
     "name": "slinky",
     "role": "elder"
   },
-  "#CVGCRRCR2": {
-    "name": "Nnea",
-    "role": "elder"
-  },
   "#2GJ9C20G": {
     "name": "Doze",
     "role": "member"
+  },
+  "#CVGCRRCR2": {
+    "name": "Nnea",
+    "role": "elder"
   },
   "#GYJVQYR": {
     "name": "Adam",
@@ -170,5 +170,9 @@
   "#20CRLUGCP9": {
     "name": "BjalkenX",
     "role": "elder"
+  },
+  "#20LL9CJP0R": {
+    "name": "Awokes",
+    "role": "member"
   }
 }

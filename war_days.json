@@ -297,7 +297,7 @@
       }
     },
     "2": {
-      "updated": "2026-12-18T19:03:36Z",
+      "updated": "2026-12-18T22:54:20Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -389,6 +389,11 @@
           "base": 0,
           "decks": 0
         },
+        "#200R8V98CP": {
+          "name": "Alan",
+          "base": 0,
+          "decks": 0
+        },
         "#VQ209LGVR": {
           "name": "Balle",
           "base": 0,
@@ -404,11 +409,6 @@
           "base": 0,
           "decks": 0
         },
-        "#JVR90JY": {
-          "name": "Mr.HamiD",
-          "base": 0,
-          "decks": 0
-        },
         "#CC2VVUGGJ": {
           "name": "xi jingping",
           "base": 0,
@@ -418,11 +418,6 @@
           "name": "Roda_gubben",
           "base": 0,
           "decks": 0
-        },
-        "#2L8V08QLL": {
-          "name": "Bossebus123",
-          "base": 1,
-          "decks": 1
         },
         "#20LL9CJP0R": {
           "name": "Awokes",
@@ -439,15 +434,10 @@
           "base": 3,
           "decks": 0
         },
-        "#J2R9RRRG": {
-          "name": "N3lson",
-          "base": 4,
-          "decks": 0
-        },
-        "#CJLPGJ2CY": {
-          "name": "BRUNO",
-          "base": 4,
-          "decks": 0
+        "#JVR90JY": {
+          "name": "Mr.HamiD",
+          "base": 0,
+          "decks": 4
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
@@ -459,20 +449,20 @@
           "base": 4,
           "decks": 0
         },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 4,
-          "decks": 0
+        "#2L8V08QLL": {
+          "name": "Bossebus123",
+          "base": 1,
+          "decks": 4
         },
         "#J0JC0L0CR": {
           "name": "chost_man10",
           "base": 3,
           "decks": 0
         },
-        "#PRVR9J9": {
-          "name": "Limpan",
+        "#PLPR0UPC9": {
+          "name": "luckzter",
           "base": 4,
-          "decks": 1
+          "decks": 2
         },
         "#GYJVQYR": {
           "name": "Adam",
@@ -499,6 +489,11 @@
           "base": 4,
           "decks": 4
         },
+        "#CJLPGJ2CY": {
+          "name": "BRUNO",
+          "base": 4,
+          "decks": 4
+        },
         "#20U2C9QLGG": {
           "name": "Wader",
           "base": 4,
@@ -513,6 +508,11 @@
           "name": "Gideon",
           "base": 4,
           "decks": 3
+        },
+        "#J2R9RRRG": {
+          "name": "N3lson",
+          "base": 4,
+          "decks": 4
         },
         "#UUGUL0JJR": {
           "name": "Padlarn",
@@ -533,6 +533,11 @@
           "name": "Hejhadi1",
           "base": 4,
           "decks": 3
+        },
+        "#PRVR9J9": {
+          "name": "Limpan",
+          "base": 4,
+          "decks": 4
         },
         "#QJ920VG2C": {
           "name": "isak",

@@ -1,11 +1,19 @@
 {
+  "#U2YJV2R2G": {
+    "name": "Hejhadi1",
+    "role": "member"
+  },
+  "#2L8V08QLL": {
+    "name": "Bossebus123",
+    "role": "member"
+  },
+  "#CJLPGJ2CY": {
+    "name": "BRUNO",
+    "role": "elder"
+  },
   "#8VV8GGGPY": {
     "name": "Leo",
     "role": "elder"
-  },
-  "#CQCUPGGG": {
-    "name": "Bjögga",
-    "role": "coLeader"
   },
   "#8CVLPV9YR": {
     "name": "Piggelin",
@@ -15,17 +23,13 @@
     "name": "Mr.HamiD",
     "role": "member"
   },
+  "#CQCUPGGG": {
+    "name": "Bjögga",
+    "role": "coLeader"
+  },
   "#PPUUULVU2": {
     "name": "Julia",
     "role": "elder"
-  },
-  "#CJLPGJ2CY": {
-    "name": "BRUNO",
-    "role": "elder"
-  },
-  "#U2YJV2R2G": {
-    "name": "Hejhadi1",
-    "role": "member"
   },
   "#P0CV8LUY": {
     "name": "Gideon",
@@ -33,10 +37,6 @@
   },
   "#QJ920VG2C": {
     "name": "isak",
-    "role": "member"
-  },
-  "#2L8V08QLL": {
-    "name": "Bossebus123",
     "role": "member"
   },
   "#G0JQ08299": {
@@ -83,13 +83,13 @@
     "name": "Thabet",
     "role": "elder"
   },
-  "#UUGUL0JJR": {
-    "name": "Padlarn",
-    "role": "elder"
-  },
   "#V882JC088": {
     "name": "Teddaren",
     "role": "member"
+  },
+  "#UUGUL0JJR": {
+    "name": "Padlarn",
+    "role": "elder"
   },
   "#P2VVLPGUJ": {
     "name": "Gabro",
@@ -157,6 +157,10 @@
   },
   "#VQ209LGVR": {
     "name": "Balle",
+    "role": "member"
+  },
+  "#200R8V98CP": {
+    "name": "Alan",
     "role": "member"
   },
   "#2Y20G0UJJ": {

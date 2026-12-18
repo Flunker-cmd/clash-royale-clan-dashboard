@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-18T06:47:43Z",
+      "type": "left",
+      "tag": "#URGGLLCQ9",
+      "name": "Ghost 2.0",
+      "role": "member"
+    },
+    {
       "date": "2026-12-18T00:48:57Z",
       "type": "joined",
       "tag": "#PYV2QVJ",
@@ -2118,13 +2125,6 @@
       "type": "joined",
       "tag": "#CR29GUUL2",
       "name": "Borboris",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-26T18:47:55Z",
-      "type": "joined",
-      "tag": "#9PJY9RYCU",
-      "name": "olle",
       "role": "member"
     }
   ]

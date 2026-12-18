@@ -2,7 +2,7 @@
   "warKey": "1:10",
   "days": {
     "1": {
-      "updated": "2026-12-18T00:48:57Z",
+      "updated": "2026-12-18T06:47:43Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -124,11 +124,6 @@
           "base": 0,
           "decks": 0
         },
-        "#8CVLPV9YR": {
-          "name": "Piggelin",
-          "base": 0,
-          "decks": 0
-        },
         "#2L8V08QLL": {
           "name": "Bossebus123",
           "base": 0,
@@ -137,7 +132,7 @@
         "#CQCUPGGG": {
           "name": "Bjögga",
           "base": 0,
-          "decks": 3
+          "decks": 4
         },
         "#20LL9CJP0R": {
           "name": "Awokes",
@@ -266,6 +261,11 @@
         },
         "#8LUY80VVG": {
           "name": "fritzl",
+          "base": 0,
+          "decks": 4
+        },
+        "#8CVLPV9YR": {
+          "name": "Piggelin",
           "base": 0,
           "decks": 4
         },

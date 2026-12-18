@@ -2,7 +2,7 @@
   "warKey": "1:10",
   "days": {
     "1": {
-      "updated": "2026-12-17T20:39:25Z",
+      "updated": "2026-12-18T00:48:57Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -14,11 +14,6 @@
           "base": 0,
           "decks": 0
         },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 0,
-          "decks": 0
-        },
         "#PYV2QVJ": {
           "name": "Tobster",
           "base": 0,
@@ -26,11 +21,6 @@
         },
         "#2Y20G0UJJ": {
           "name": "kurre450",
-          "base": 0,
-          "decks": 0
-        },
-        "#2L8V08QLL": {
-          "name": "Bossebus123",
           "base": 0,
           "decks": 0
         },
@@ -109,16 +99,6 @@
           "base": 0,
           "decks": 0
         },
-        "#VGPYCR0JG": {
-          "name": "Rasse08;)",
-          "base": 0,
-          "decks": 0
-        },
-        "#URUQ09LVG": {
-          "name": "wisely",
-          "base": 0,
-          "decks": 0
-        },
         "#VQ209LGVR": {
           "name": "Balle",
           "base": 0,
@@ -131,11 +111,6 @@
         },
         "#VV0R9CUGV": {
           "name": "DunderHonung123",
-          "base": 0,
-          "decks": 0
-        },
-        "#CVYL9CR92": {
-          "name": "A19",
           "base": 0,
           "decks": 0
         },
@@ -154,8 +129,8 @@
           "base": 0,
           "decks": 0
         },
-        "#QJ920VG2C": {
-          "name": "isak",
+        "#2L8V08QLL": {
+          "name": "Bossebus123",
           "base": 0,
           "decks": 1
         },
@@ -164,20 +139,20 @@
           "base": 0,
           "decks": 3
         },
-        "#VJ9GP8UJ8": {
-          "name": "amj",
-          "base": 0,
-          "decks": 3
-        },
-        "#PRVR9J9": {
-          "name": "Limpan",
-          "base": 0,
-          "decks": 2
-        },
         "#20LL9CJP0R": {
           "name": "Awokes",
           "base": 0,
           "decks": 4
+        },
+        "#VGPYCR0JG": {
+          "name": "Rasse08;)",
+          "base": 0,
+          "decks": 2
+        },
+        "#CVYL9CR92": {
+          "name": "A19",
+          "base": 0,
+          "decks": 3
         },
         "#J2R9RRRG": {
           "name": "N3lson",
@@ -189,15 +164,15 @@
           "base": 0,
           "decks": 4
         },
+        "#PRVR9J9": {
+          "name": "Limpan",
+          "base": 0,
+          "decks": 3
+        },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
           "base": 0,
           "decks": 4
-        },
-        "#UUGUL0JJR": {
-          "name": "Padlarn",
-          "base": 0,
-          "decks": 3
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
@@ -206,6 +181,11 @@
         },
         "#20U2C9QLGG": {
           "name": "Wader",
+          "base": 0,
+          "decks": 4
+        },
+        "#VJ9GP8UJ8": {
+          "name": "amj",
           "base": 0,
           "decks": 4
         },
@@ -219,8 +199,23 @@
           "base": 0,
           "decks": 4
         },
+        "#GYJVQYR": {
+          "name": "Adam",
+          "base": 0,
+          "decks": 4
+        },
         "#VCYPG98JG": {
           "name": "OGDUNEDAN",
+          "base": 0,
+          "decks": 4
+        },
+        "#URUQ09LVG": {
+          "name": "wisely",
+          "base": 0,
+          "decks": 4
+        },
+        "#QJ920VG2C": {
+          "name": "isak",
           "base": 0,
           "decks": 4
         },
@@ -236,6 +231,11 @@
         },
         "#CVGCRRCR2": {
           "name": "Nnea",
+          "base": 0,
+          "decks": 4
+        },
+        "#UUGUL0JJR": {
+          "name": "Padlarn",
           "base": 0,
           "decks": 4
         },

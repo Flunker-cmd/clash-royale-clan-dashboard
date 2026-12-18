@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-18T19:03:36Z",
+      "type": "joined",
+      "tag": "#JVR90JY",
+      "name": "Mr.HamiD",
+      "role": "member"
+    },
+    {
       "date": "2026-12-18T06:47:43Z",
       "type": "left",
       "tag": "#URGGLLCQ9",
@@ -2118,13 +2125,6 @@
       "type": "left",
       "tag": "#VYPLJG9U9",
       "name": "xavix",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-27T11:10:31Z",
-      "type": "joined",
-      "tag": "#CR29GUUL2",
-      "name": "Borboris",
       "role": "member"
     }
   ]

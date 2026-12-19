@@ -297,7 +297,7 @@
       }
     },
     "2": {
-      "updated": "2026-12-19T02:22:29Z",
+      "updated": "2026-12-19T08:16:38Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -454,25 +454,10 @@
           "base": 3,
           "decks": 0
         },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 4,
-          "decks": 2
-        },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 4,
-          "decks": 1
-        },
         "#VJ9GP8UJ8": {
           "name": "amj",
           "base": 4,
           "decks": 2
-        },
-        "#8CVLPV9YR": {
-          "name": "Piggelin",
-          "base": 4,
-          "decks": 0
         },
         "#CQCUPGGG": {
           "name": "Bjögga",
@@ -504,8 +489,18 @@
           "base": 4,
           "decks": 3
         },
+        "#PLPR0UPC9": {
+          "name": "luckzter",
+          "base": 4,
+          "decks": 4
+        },
         "#J2R9RRRG": {
           "name": "N3lson",
+          "base": 4,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
           "base": 4,
           "decks": 4
         },
@@ -581,6 +576,11 @@
         },
         "#PPJPY09GP": {
           "name": "BjalkenGG",
+          "base": 4,
+          "decks": 4
+        },
+        "#8CVLPV9YR": {
+          "name": "Piggelin",
           "base": 4,
           "decks": 4
         },

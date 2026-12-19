@@ -2,6 +2,20 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-19T14:23:16Z",
+      "type": "left",
+      "tag": "#200R8V98CP",
+      "name": "Alan",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-19T14:23:16Z",
+      "type": "left",
+      "tag": "#2Y20G0UJJ",
+      "name": "kurre450",
+      "role": "member"
+    },
+    {
       "date": "2026-12-18T22:54:20Z",
       "type": "joined",
       "tag": "#200R8V98CP",
@@ -2111,20 +2125,6 @@
       "type": "left",
       "tag": "#CR29GUUL2",
       "name": "Borboris",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-28T07:51:58Z",
-      "type": "left",
-      "tag": "#VGV28R0GQ",
-      "name": "bot 1",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-27T19:25:24Z",
-      "type": "joined",
-      "tag": "#22UCU8URJ",
-      "name": "StripyAphid0",
       "role": "member"
     }
   ]

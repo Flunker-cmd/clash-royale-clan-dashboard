@@ -602,7 +602,7 @@
       }
     },
     "3": {
-      "updated": "2026-12-20T01:15:07Z",
+      "updated": "2026-12-20T06:39:45Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -699,11 +699,6 @@
           "base": 1,
           "decks": 0
         },
-        "#VGPYCR0JG": {
-          "name": "Rasse08;)",
-          "base": 2,
-          "decks": 0
-        },
         "#CVYL9CR92": {
           "name": "A19",
           "base": 3,
@@ -744,15 +739,10 @@
           "base": 5,
           "decks": 1
         },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 7,
-          "decks": 0
-        },
-        "#J2R9RRRG": {
-          "name": "N3lson",
-          "base": 8,
-          "decks": 0
+        "#VGPYCR0JG": {
+          "name": "Rasse08;)",
+          "base": 2,
+          "decks": 4
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
@@ -789,11 +779,6 @@
           "base": 8,
           "decks": 4
         },
-        "#8CVLPV9YR": {
-          "name": "Piggelin",
-          "base": 8,
-          "decks": 0
-        },
         "#CQCUPGGG": {
           "name": "Bjögga",
           "base": 8,
@@ -801,6 +786,11 @@
         },
         "#URUQ09LVG": {
           "name": "wisely",
+          "base": 8,
+          "decks": 4
+        },
+        "#J2R9RRRG": {
+          "name": "N3lson",
           "base": 8,
           "decks": 4
         },
@@ -849,6 +839,11 @@
           "base": 8,
           "decks": 4
         },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 7,
+          "decks": 4
+        },
         "#RUV8V8GVR": {
           "name": "MEGABAENIS",
           "base": 8,
@@ -881,6 +876,11 @@
         },
         "#PPUUULVU2": {
           "name": "Julia",
+          "base": 8,
+          "decks": 4
+        },
+        "#8CVLPV9YR": {
+          "name": "Piggelin",
           "base": 8,
           "decks": 4
         },

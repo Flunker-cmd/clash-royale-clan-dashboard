@@ -907,7 +907,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-20T13:34:39Z",
+      "updated": "2026-12-20T18:38:58Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -941,6 +941,11 @@
         },
         "#UC2LCCYCY": {
           "name": "hoo",
+          "base": 0,
+          "decks": 0
+        },
+        "#V0J00PCPQ": {
+          "name": "AI",
           "base": 0,
           "decks": 0
         },
@@ -999,11 +1004,6 @@
           "base": 0,
           "decks": 0
         },
-        "#CVYL9CR92": {
-          "name": "A19",
-          "base": 3,
-          "decks": 0
-        },
         "#JVR90JY": {
           "name": "Mr.HamiD",
           "base": 4,
@@ -1024,25 +1024,30 @@
           "base": 6,
           "decks": 0
         },
-        "#2L8V08QLL": {
-          "name": "Bossebus123",
-          "base": 6,
-          "decks": 0
-        },
-        "#Q8Q0QQ9JY": {
-          "name": "sariya",
-          "base": 4,
-          "decks": 3
-        },
         "#PVCVQYJ0": {
           "name": "Lexagon",
           "base": 1,
           "decks": 4
         },
+        "#Q8Q0QQ9JY": {
+          "name": "sariya",
+          "base": 4,
+          "decks": 4
+        },
+        "#CVYL9CR92": {
+          "name": "A19",
+          "base": 3,
+          "decks": 2
+        },
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
           "base": 6,
           "decks": 0
+        },
+        "#2L8V08QLL": {
+          "name": "Bossebus123",
+          "base": 6,
+          "decks": 2
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
@@ -1059,20 +1064,15 @@
           "base": 4,
           "decks": 4
         },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 10,
-          "decks": 0
-        },
         "#V882JC088": {
           "name": "Teddaren",
           "base": 8,
           "decks": 0
         },
-        "#P2VVLPGUJ": {
-          "name": "Gabro",
-          "base": 12,
-          "decks": 0
+        "#PLPR0UPC9": {
+          "name": "luckzter",
+          "base": 10,
+          "decks": 2
         },
         "#CQCUPGGG": {
           "name": "Bjögga",
@@ -1081,11 +1081,6 @@
         },
         "#URUQ09LVG": {
           "name": "wisely",
-          "base": 12,
-          "decks": 0
-        },
-        "#CJLPGJ2CY": {
-          "name": "BRUNO",
           "base": 12,
           "decks": 0
         },
@@ -1099,11 +1094,6 @@
           "base": 11,
           "decks": 0
         },
-        "#CVGCRRCR2": {
-          "name": "Nnea",
-          "base": 12,
-          "decks": 0
-        },
         "#VJ9GP8UJ8": {
           "name": "amj",
           "base": 10,
@@ -1114,35 +1104,15 @@
           "base": 12,
           "decks": 0
         },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 11,
-          "decks": 0
-        },
-        "#RUV8V8GVR": {
-          "name": "MEGABAENIS",
-          "base": 12,
-          "decks": 0
-        },
         "#UVJU8Q90V": {
           "name": "WilliR5",
           "base": 12,
           "decks": 0
         },
-        "#CC0JPP0UL": {
-          "name": "slinky",
+        "#P2VVLPGUJ": {
+          "name": "Gabro",
           "base": 12,
-          "decks": 0
-        },
-        "#PRVR9J9": {
-          "name": "Limpan",
-          "base": 12,
-          "decks": 3
-        },
-        "#PPUUULVU2": {
-          "name": "Julia",
-          "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#8CVLPV9YR": {
           "name": "Piggelin",
@@ -1154,33 +1124,53 @@
           "base": 12,
           "decks": 4
         },
+        "#PRVR9J9": {
+          "name": "Limpan",
+          "base": 12,
+          "decks": 4
+        },
         "#YPCURPPY2": {
           "name": "BullyMeILLc|_|M",
+          "base": 12,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 11,
+          "decks": 2
+        },
+        "#CJLPGJ2CY": {
+          "name": "BRUNO",
           "base": 12,
           "decks": 4
         },
         "#UUGUL0JJR": {
           "name": "Padlarn",
           "base": 12,
-          "decks": 3
-        },
-        "#G0JQ08299": {
-          "name": "Tren 9",
-          "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#20U2C9QLGG": {
           "name": "Wader",
           "base": 12,
           "decks": 4
         },
-        "#20CRLUGCP9": {
-          "name": "BjalkenX",
+        "#CVGCRRCR2": {
+          "name": "Nnea",
           "base": 12,
-          "decks": 3
+          "decks": 4
+        },
+        "#RUV8V8GVR": {
+          "name": "MEGABAENIS",
+          "base": 12,
+          "decks": 4
         },
         "#VCYPG98JG": {
           "name": "OGDUNEDAN",
+          "base": 12,
+          "decks": 4
+        },
+        "#20CRLUGCP9": {
+          "name": "BjalkenX",
           "base": 12,
           "decks": 4
         },
@@ -1189,10 +1179,10 @@
           "base": 12,
           "decks": 4
         },
-        "#2G9PV0LQ0": {
-          "name": "Thabet",
+        "#CC0JPP0UL": {
+          "name": "slinky",
           "base": 12,
-          "decks": 2
+          "decks": 4
         },
         "#8LUY80VVG": {
           "name": "fritzl",
@@ -1204,8 +1194,23 @@
           "base": 12,
           "decks": 4
         },
+        "#PPUUULVU2": {
+          "name": "Julia",
+          "base": 12,
+          "decks": 4
+        },
+        "#G0JQ08299": {
+          "name": "Tren 9",
+          "base": 12,
+          "decks": 4
+        },
         "#8VV8GGGPY": {
           "name": "Leo",
+          "base": 12,
+          "decks": 4
+        },
+        "#2G9PV0LQ0": {
+          "name": "Thabet",
           "base": 12,
           "decks": 4
         }

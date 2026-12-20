@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-20T13:34:39Z",
+      "type": "left",
+      "tag": "#2GJ9C20G",
+      "name": "Doze",
+      "role": "member"
+    },
+    {
       "date": "2026-12-19T14:23:16Z",
       "type": "left",
       "tag": "#200R8V98CP",
@@ -2118,13 +2125,6 @@
       "type": "left",
       "tag": "#ULQLUL9CC",
       "name": "Arvid",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-28T16:10:49Z",
-      "type": "left",
-      "tag": "#CR29GUUL2",
-      "name": "Borboris",
       "role": "member"
     }
   ]

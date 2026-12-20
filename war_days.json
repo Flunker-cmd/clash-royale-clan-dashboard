@@ -602,7 +602,7 @@
       }
     },
     "3": {
-      "updated": "2026-12-19T22:21:35Z",
+      "updated": "2026-12-20T01:15:07Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -699,11 +699,6 @@
           "base": 1,
           "decks": 0
         },
-        "#UCUPCJ2Q0": {
-          "name": "sarachino123",
-          "base": 0,
-          "decks": 3
-        },
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
           "base": 2,
@@ -718,6 +713,11 @@
           "name": "Mr.HamiD",
           "base": 4,
           "decks": 0
+        },
+        "#UCUPCJ2Q0": {
+          "name": "sarachino123",
+          "base": 0,
+          "decks": 4
         },
         "#Q8Q0QQ9JY": {
           "name": "sariya",
@@ -749,18 +749,8 @@
           "base": 7,
           "decks": 0
         },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 8,
-          "decks": 0
-        },
         "#J2R9RRRG": {
           "name": "N3lson",
-          "base": 8,
-          "decks": 0
-        },
-        "#GYJVQYR": {
-          "name": "Adam",
           "base": 8,
           "decks": 0
         },
@@ -773,6 +763,11 @@
           "name": "chost_man10",
           "base": 3,
           "decks": 4
+        },
+        "#PLPR0UPC9": {
+          "name": "luckzter",
+          "base": 8,
+          "decks": 2
         },
         "#V882JC088": {
           "name": "Teddaren",
@@ -794,11 +789,6 @@
           "base": 8,
           "decks": 4
         },
-        "#URUQ09LVG": {
-          "name": "wisely",
-          "base": 8,
-          "decks": 3
-        },
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 8,
@@ -809,8 +799,18 @@
           "base": 8,
           "decks": 4
         },
+        "#URUQ09LVG": {
+          "name": "wisely",
+          "base": 8,
+          "decks": 4
+        },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
+          "base": 8,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
           "base": 8,
           "decks": 4
         },

@@ -907,7 +907,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-20T18:38:58Z",
+      "updated": "2026-12-20T22:35:30Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -1004,25 +1004,15 @@
           "base": 0,
           "decks": 0
         },
-        "#JVR90JY": {
-          "name": "Mr.HamiD",
+        "#PYV2QVJ": {
+          "name": "Tobster",
           "base": 4,
           "decks": 0
         },
         "#UCUPCJ2Q0": {
           "name": "sarachino123",
           "base": 4,
-          "decks": 0
-        },
-        "#PYV2QVJ": {
-          "name": "Tobster",
-          "base": 4,
-          "decks": 0
-        },
-        "#20LL9CJP0R": {
-          "name": "Awokes",
-          "base": 6,
-          "decks": 0
+          "decks": 1
         },
         "#PVCVQYJ0": {
           "name": "Lexagon",
@@ -1034,6 +1024,16 @@
           "base": 4,
           "decks": 4
         },
+        "#JVR90JY": {
+          "name": "Mr.HamiD",
+          "base": 4,
+          "decks": 4
+        },
+        "#20LL9CJP0R": {
+          "name": "Awokes",
+          "base": 6,
+          "decks": 3
+        },
         "#CVYL9CR92": {
           "name": "A19",
           "base": 3,
@@ -1042,12 +1042,7 @@
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
           "base": 6,
-          "decks": 0
-        },
-        "#2L8V08QLL": {
-          "name": "Bossebus123",
-          "base": 6,
-          "decks": 2
+          "decks": 1
         },
         "#2QL8VQRUP": {
           "name": "The Viking",
@@ -1064,15 +1059,15 @@
           "base": 4,
           "decks": 4
         },
+        "#2L8V08QLL": {
+          "name": "Bossebus123",
+          "base": 6,
+          "decks": 4
+        },
         "#V882JC088": {
           "name": "Teddaren",
           "base": 8,
           "decks": 0
-        },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 10,
-          "decks": 2
         },
         "#CQCUPGGG": {
           "name": "Bjögga",
@@ -1083,6 +1078,11 @@
           "name": "wisely",
           "base": 12,
           "decks": 0
+        },
+        "#PLPR0UPC9": {
+          "name": "luckzter",
+          "base": 10,
+          "decks": 4
         },
         "#GYJVQYR": {
           "name": "Adam",

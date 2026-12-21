@@ -907,7 +907,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-20T22:35:30Z",
+      "updated": "2026-12-21T02:22:17Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -1064,18 +1064,8 @@
           "base": 6,
           "decks": 4
         },
-        "#V882JC088": {
-          "name": "Teddaren",
-          "base": 8,
-          "decks": 0
-        },
         "#CQCUPGGG": {
           "name": "Bjögga",
-          "base": 12,
-          "decks": 0
-        },
-        "#URUQ09LVG": {
-          "name": "wisely",
           "base": 12,
           "decks": 0
         },
@@ -1083,11 +1073,6 @@
           "name": "luckzter",
           "base": 10,
           "decks": 4
-        },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 12,
-          "decks": 0
         },
         "#U2YJV2R2G": {
           "name": "Hejhadi1",
@@ -1104,6 +1089,11 @@
           "base": 12,
           "decks": 0
         },
+        "#URUQ09LVG": {
+          "name": "wisely",
+          "base": 12,
+          "decks": 4
+        },
         "#UVJU8Q90V": {
           "name": "WilliR5",
           "base": 12,
@@ -1112,6 +1102,16 @@
         "#P2VVLPGUJ": {
           "name": "Gabro",
           "base": 12,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
+          "base": 12,
+          "decks": 4
+        },
+        "#V882JC088": {
+          "name": "Teddaren",
+          "base": 8,
           "decks": 4
         },
         "#8CVLPV9YR": {
@@ -1133,11 +1133,6 @@
           "name": "BullyMeILLc|_|M",
           "base": 12,
           "decks": 4
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 11,
-          "decks": 2
         },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
@@ -1177,6 +1172,11 @@
         "#20VYLRPCYG": {
           "name": "OG27",
           "base": 12,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
+          "base": 11,
           "decks": 4
         },
         "#CC0JPP0UL": {

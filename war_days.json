@@ -907,7 +907,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-21T02:22:17Z",
+      "updated": "2026-12-21T09:21:31Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -1094,11 +1094,6 @@
           "base": 12,
           "decks": 4
         },
-        "#UVJU8Q90V": {
-          "name": "WilliR5",
-          "base": 12,
-          "decks": 0
-        },
         "#P2VVLPGUJ": {
           "name": "Gabro",
           "base": 12,
@@ -1113,11 +1108,6 @@
           "name": "Teddaren",
           "base": 8,
           "decks": 4
-        },
-        "#8CVLPV9YR": {
-          "name": "Piggelin",
-          "base": 12,
-          "decks": 0
         },
         "#J2R9RRRG": {
           "name": "N3lson",
@@ -1179,6 +1169,11 @@
           "base": 11,
           "decks": 4
         },
+        "#UVJU8Q90V": {
+          "name": "WilliR5",
+          "base": 12,
+          "decks": 4
+        },
         "#CC0JPP0UL": {
           "name": "slinky",
           "base": 12,
@@ -1196,6 +1191,11 @@
         },
         "#PPUUULVU2": {
           "name": "Julia",
+          "base": 12,
+          "decks": 4
+        },
+        "#8CVLPV9YR": {
+          "name": "Piggelin",
           "base": 12,
           "decks": 4
         },

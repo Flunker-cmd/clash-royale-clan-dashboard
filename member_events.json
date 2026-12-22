@@ -2,6 +2,20 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-22T22:12:52Z",
+      "type": "joined",
+      "tag": "#C9V9QPGLC",
+      "name": "Felipe",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-22T22:12:52Z",
+      "type": "joined",
+      "tag": "#VGLUC9JRL",
+      "name": "mackan",
+      "role": "member"
+    },
+    {
       "date": "2026-12-22T09:13:11Z",
       "type": "joined",
       "tag": "#VVYCLY9GU",
@@ -2112,20 +2126,6 @@
       "type": "left",
       "tag": "#L2GJPVJC2",
       "name": "nyberg",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-28T16:10:49Z",
-      "type": "joined",
-      "tag": "#2QQ9UQRRG",
-      "name": "Biffen",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-28T16:10:49Z",
-      "type": "joined",
-      "tag": "#YLGURVVU8",
-      "name": "Coffee",
       "role": "member"
     }
   ]

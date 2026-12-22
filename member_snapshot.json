@@ -1,4 +1,36 @@
 {
+  "#CJLPGJ2CY": {
+    "name": "BRUNO",
+    "role": "elder"
+  },
+  "#CQCUPGGG": {
+    "name": "Bjögga",
+    "role": "coLeader"
+  },
+  "#2L8V08QLL": {
+    "name": "Bossebus123",
+    "role": "member"
+  },
+  "#UVJU8Q90V": {
+    "name": "WilliR5",
+    "role": "elder"
+  },
+  "#VGPYCR0JG": {
+    "name": "Rasse08;)",
+    "role": "member"
+  },
+  "#U2YJV2R2G": {
+    "name": "Hejhadi1",
+    "role": "member"
+  },
+  "#8LUY80VVG": {
+    "name": "fritzl",
+    "role": "member"
+  },
+  "#8CVLPV9YR": {
+    "name": "Piggelin",
+    "role": "elder"
+  },
   "#P0CV8LUY": {
     "name": "Gideon",
     "role": "elder"
@@ -11,40 +43,8 @@
     "name": "Julia",
     "role": "elder"
   },
-  "#8CVLPV9YR": {
-    "name": "Piggelin",
-    "role": "elder"
-  },
-  "#2L8V08QLL": {
-    "name": "Bossebus123",
-    "role": "member"
-  },
-  "#VGPYCR0JG": {
-    "name": "Rasse08;)",
-    "role": "member"
-  },
-  "#CQCUPGGG": {
-    "name": "Bjögga",
-    "role": "coLeader"
-  },
-  "#U2YJV2R2G": {
-    "name": "Hejhadi1",
-    "role": "member"
-  },
-  "#UVJU8Q90V": {
-    "name": "WilliR5",
-    "role": "elder"
-  },
   "#8VV8GGGPY": {
     "name": "Leo",
-    "role": "elder"
-  },
-  "#8LUY80VVG": {
-    "name": "fritzl",
-    "role": "member"
-  },
-  "#CJLPGJ2CY": {
-    "name": "BRUNO",
     "role": "elder"
   },
   "#RUV8V8GVR": {
@@ -127,12 +127,12 @@
     "name": "N3lson",
     "role": "leader"
   },
-  "#CC0JPP0UL": {
-    "name": "slinky",
-    "role": "elder"
-  },
   "#20U2C9QLGG": {
     "name": "Wader",
+    "role": "elder"
+  },
+  "#CC0JPP0UL": {
+    "name": "slinky",
     "role": "elder"
   },
   "#CVGCRRCR2": {
@@ -167,6 +167,10 @@
     "name": "sariya",
     "role": "member"
   },
+  "#VVYCLY9GU": {
+    "name": "Toalettborsten",
+    "role": "member"
+  },
   "#UCUPCJ2Q0": {
     "name": "sarachino123",
     "role": "member"
@@ -177,6 +181,10 @@
   },
   "#20LL9CJP0R": {
     "name": "Awokes",
+    "role": "member"
+  },
+  "#PJGR9UGYJ": {
+    "name": "lucas",
     "role": "member"
   }
 }

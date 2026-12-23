@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-23T23:17:29Z",
+      "type": "left",
+      "tag": "#VGLUC9JRL",
+      "name": "mackan",
+      "role": "member"
+    },
+    {
       "date": "2026-12-23T17:59:11Z",
       "type": "joined",
       "tag": "#VG80PULPP",
@@ -2120,13 +2127,6 @@
       "name": "Teddaren",
       "from": "member",
       "to": "elder"
-    },
-    {
-      "date": "2026-09-30T13:07:17Z",
-      "type": "joined",
-      "tag": "#29QVRUVPP",
-      "name": "gaGAB",
-      "role": "member"
     }
   ]
 }

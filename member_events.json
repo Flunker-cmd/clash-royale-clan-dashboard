@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-23T02:38:09Z",
+      "type": "left",
+      "tag": "#2JC8C9VVP",
+      "name": "iron m",
+      "role": "member"
+    },
+    {
       "date": "2026-12-22T22:12:52Z",
       "type": "joined",
       "tag": "#C9V9QPGLC",
@@ -2119,13 +2126,6 @@
       "type": "left",
       "tag": "#JVGPJJJUV",
       "name": "Chicken man",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-29T21:07:38Z",
-      "type": "left",
-      "tag": "#L2GJPVJC2",
-      "name": "nyberg",
       "role": "member"
     }
   ]

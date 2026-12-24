@@ -2,6 +2,20 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-24T18:59:13Z",
+      "type": "joined",
+      "tag": "#Y9CG89R",
+      "name": "marcus king",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-24T18:59:13Z",
+      "type": "left",
+      "tag": "#PJGR9UGYJ",
+      "name": "lucas",
+      "role": "member"
+    },
+    {
       "date": "2026-12-24T11:44:28Z",
       "type": "joined",
       "tag": "#20L8LLUC0G",
@@ -2108,22 +2122,6 @@
       "type": "promoted",
       "tag": "#GYJVQYR",
       "name": "Adam",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-30T22:41:30Z",
-      "type": "promoted",
-      "tag": "#8VV8GGGPY",
-      "name": "Leo",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-30T22:41:30Z",
-      "type": "promoted",
-      "tag": "#PRVR9J9",
-      "name": "Limpan",
       "from": "member",
       "to": "elder"
     }

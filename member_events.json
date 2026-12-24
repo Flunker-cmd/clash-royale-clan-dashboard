@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-24T11:44:28Z",
+      "type": "joined",
+      "tag": "#20L8LLUC0G",
+      "name": "jinneboss",
+      "role": "member"
+    },
+    {
       "date": "2026-12-23T23:17:29Z",
       "type": "left",
       "tag": "#VGLUC9JRL",
@@ -2117,14 +2124,6 @@
       "type": "promoted",
       "tag": "#PRVR9J9",
       "name": "Limpan",
-      "from": "member",
-      "to": "elder"
-    },
-    {
-      "date": "2026-09-30T22:41:30Z",
-      "type": "promoted",
-      "tag": "#V882JC088",
-      "name": "Teddaren",
       "from": "member",
       "to": "elder"
     }

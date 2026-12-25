@@ -2,6 +2,41 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-25T20:41:37Z",
+      "type": "joined",
+      "tag": "#JYRJ8QU8",
+      "name": "Jonte",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-25T20:41:37Z",
+      "type": "joined",
+      "tag": "#RC0JGLQC2",
+      "name": "ingefära",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-25T20:41:37Z",
+      "type": "left",
+      "tag": "#C9V9QPGLC",
+      "name": "Felipe",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-25T20:41:37Z",
+      "type": "left",
+      "tag": "#J0JC0L0CR",
+      "name": "chost_man10",
+      "role": "member"
+    },
+    {
+      "date": "2026-12-25T20:41:37Z",
+      "type": "left",
+      "tag": "#20L8LLUC0G",
+      "name": "jinneboss",
+      "role": "member"
+    },
+    {
       "date": "2026-12-25T06:32:59Z",
       "type": "left",
       "tag": "#20LL9CJP0R",
@@ -2087,42 +2122,6 @@
       "tag": "#CJ228LGG9",
       "name": "PNystrom",
       "role": "member"
-    },
-    {
-      "date": "2026-10-02T18:46:23Z",
-      "type": "left",
-      "tag": "#29QVRUVPP",
-      "name": "gaGAB",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-02T13:18:55Z",
-      "type": "joined",
-      "tag": "#200Q222J20",
-      "name": "paul",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-02T13:18:55Z",
-      "type": "left",
-      "tag": "#9PJY9RYCU",
-      "name": "olle",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-02T13:18:55Z",
-      "type": "left",
-      "tag": "#PRP2UG2LU",
-      "name": "pankake",
-      "role": "member"
-    },
-    {
-      "date": "2026-09-30T22:41:30Z",
-      "type": "demoted",
-      "tag": "#20929PYR0",
-      "name": "Reavy",
-      "from": "elder",
-      "to": "member"
     }
   ]
 }

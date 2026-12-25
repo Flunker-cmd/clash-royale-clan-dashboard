@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-25T06:32:59Z",
+      "type": "left",
+      "tag": "#20LL9CJP0R",
+      "name": "Awokes",
+      "role": "member"
+    },
+    {
       "date": "2026-12-24T18:59:13Z",
       "type": "joined",
       "tag": "#Y9CG89R",
@@ -2116,14 +2123,6 @@
       "name": "Reavy",
       "from": "elder",
       "to": "member"
-    },
-    {
-      "date": "2026-09-30T22:41:30Z",
-      "type": "promoted",
-      "tag": "#GYJVQYR",
-      "name": "Adam",
-      "from": "member",
-      "to": "elder"
     }
   ]
 }

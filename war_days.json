@@ -367,7 +367,7 @@
       }
     },
     "2": {
-      "updated": "2026-12-26T01:24:25Z",
+      "updated": "2026-12-26T08:49:35Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -539,20 +539,10 @@
           "base": 0,
           "decks": 4
         },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 4,
-          "decks": 0
-        },
         "#Y9CG89R": {
           "name": "marcus king",
           "base": 4,
           "decks": 2
-        },
-        "#CQCUPGGG": {
-          "name": "Bjögga",
-          "base": 4,
-          "decks": 0
         },
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
@@ -604,25 +594,15 @@
           "base": 0,
           "decks": 4
         },
-        "#PVCVQYJ0": {
-          "name": "Lexagon",
+        "#CQCUPGGG": {
+          "name": "Bjögga",
           "base": 4,
-          "decks": 1
-        },
-        "#8CVLPV9YR": {
-          "name": "Piggelin",
-          "base": 4,
-          "decks": 0
+          "decks": 2
         },
         "#JYRJ8QU8": {
           "name": "Jonte",
           "base": 0,
           "decks": 4
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 4,
-          "decks": 0
         },
         "#JVR90JY": {
           "name": "Mr.HamiD",
@@ -636,6 +616,11 @@
         },
         "#PLPR0UPC9": {
           "name": "luckzter",
+          "base": 4,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
           "base": 4,
           "decks": 4
         },
@@ -694,6 +679,11 @@
           "base": 4,
           "decks": 4
         },
+        "#PVCVQYJ0": {
+          "name": "Lexagon",
+          "base": 4,
+          "decks": 4
+        },
         "#P2VVLPGUJ": {
           "name": "Gabro",
           "base": 4,
@@ -711,6 +701,11 @@
         },
         "#8VV8GGGPY": {
           "name": "Leo",
+          "base": 4,
+          "decks": 4
+        },
+        "#8CVLPV9YR": {
+          "name": "Piggelin",
           "base": 4,
           "decks": 4
         },
@@ -736,6 +731,11 @@
         },
         "#PPJPY09GP": {
           "name": "BjalkenGG",
+          "base": 4,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
           "base": 4,
           "decks": 4
         }

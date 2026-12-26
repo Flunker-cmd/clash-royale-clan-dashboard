@@ -332,15 +332,6 @@
         "decksUsedToday": 0
       },
       {
-        "tag": "#QJ920VG2C",
-        "name": "isak",
-        "fame": 700,
-        "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 4,
-        "decksUsedToday": 0
-      },
-      {
         "tag": "#JYRJ8QU8",
         "name": "Jonte",
         "fame": 800,
@@ -359,33 +350,6 @@
         "decksUsedToday": 1
       },
       {
-        "tag": "#CQCUPGGG",
-        "name": "Bjögga",
-        "fame": 900,
-        "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 7,
-        "decksUsedToday": 0
-      },
-      {
-        "tag": "#JVR90JY",
-        "name": "Mr.HamiD",
-        "fame": 900,
-        "repairPoints": 0,
-        "boatAttacks": 8,
-        "decksUsed": 8,
-        "decksUsedToday": 0
-      },
-      {
-        "tag": "#J2R9RRRG",
-        "name": "N3lson",
-        "fame": 900,
-        "repairPoints": 0,
-        "boatAttacks": 4,
-        "decksUsed": 8,
-        "decksUsedToday": 0
-      },
-      {
         "tag": "#QC888G0Q2",
         "name": "Ms. vitlök",
         "fame": 1000,
@@ -393,6 +357,15 @@
         "boatAttacks": 12,
         "decksUsed": 12,
         "decksUsedToday": 4
+      },
+      {
+        "tag": "#QJ920VG2C",
+        "name": "isak",
+        "fame": 1000,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 6,
+        "decksUsedToday": 2
       },
       {
         "tag": "#CVYL9CR92",
@@ -413,6 +386,15 @@
         "decksUsedToday": 0
       },
       {
+        "tag": "#CQCUPGGG",
+        "name": "Bjögga",
+        "fame": 1100,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 9,
+        "decksUsedToday": 2
+      },
+      {
         "tag": "#VGPYCR0JG",
         "name": "Rasse08;)",
         "fame": 1100,
@@ -420,6 +402,15 @@
         "boatAttacks": 0,
         "decksUsed": 7,
         "decksUsedToday": 3
+      },
+      {
+        "tag": "#J2R9RRRG",
+        "name": "N3lson",
+        "fame": 1100,
+        "repairPoints": 0,
+        "boatAttacks": 4,
+        "decksUsed": 10,
+        "decksUsedToday": 2
       },
       {
         "tag": "#URUQ09LVG",
@@ -442,15 +433,6 @@
       {
         "tag": "#20CRLUGCP9",
         "name": "BjalkenX",
-        "fame": 1200,
-        "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 8,
-        "decksUsedToday": 0
-      },
-      {
-        "tag": "#VJ9GP8UJ8",
-        "name": "amj",
         "fame": 1200,
         "repairPoints": 0,
         "boatAttacks": 0,
@@ -494,13 +476,13 @@
         "decksUsedToday": 4
       },
       {
-        "tag": "#U2YJV2R2G",
-        "name": "Hejhadi1",
-        "fame": 1450,
+        "tag": "#JVR90JY",
+        "name": "Mr.HamiD",
+        "fame": 1400,
         "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 8,
-        "decksUsedToday": 1
+        "boatAttacks": 12,
+        "decksUsed": 12,
+        "decksUsedToday": 4
       },
       {
         "tag": "#YPCURPPY2",
@@ -548,6 +530,24 @@
         "decksUsedToday": 1
       },
       {
+        "tag": "#VJ9GP8UJ8",
+        "name": "amj",
+        "fame": 1600,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 12,
+        "decksUsedToday": 4
+      },
+      {
+        "tag": "#U2YJV2R2G",
+        "name": "Hejhadi1",
+        "fame": 1650,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 10,
+        "decksUsedToday": 3
+      },
+      {
         "tag": "#PPJPY09GP",
         "name": "BjalkenGG",
         "fame": 1700,
@@ -566,15 +566,6 @@
         "decksUsedToday": 4
       },
       {
-        "tag": "#20VYLRPCYG",
-        "name": "OG27",
-        "fame": 1700,
-        "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 9,
-        "decksUsedToday": 1
-      },
-      {
         "tag": "#GYJVQYR",
         "name": "Adam",
         "fame": 1800,
@@ -584,15 +575,6 @@
         "decksUsedToday": 4
       },
       {
-        "tag": "#P0CV8LUY",
-        "name": "Gideon",
-        "fame": 1800,
-        "repairPoints": 0,
-        "boatAttacks": 0,
-        "decksUsed": 8,
-        "decksUsedToday": 0
-      },
-      {
         "tag": "#8VV8GGGPY",
         "name": "Leo",
         "fame": 1900,
@@ -600,6 +582,15 @@
         "boatAttacks": 0,
         "decksUsed": 12,
         "decksUsedToday": 4
+      },
+      {
+        "tag": "#P0CV8LUY",
+        "name": "Gideon",
+        "fame": 1900,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 9,
+        "decksUsedToday": 1
       },
       {
         "tag": "#PPUUULVU2",
@@ -681,9 +672,18 @@
         "boatAttacks": 0,
         "decksUsed": 12,
         "decksUsedToday": 4
+      },
+      {
+        "tag": "#20VYLRPCYG",
+        "name": "OG27",
+        "fame": 2300,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 12,
+        "decksUsedToday": 4
       }
     ],
-    "periodPoints": 14250,
+    "periodPoints": 16750,
     "clanScore": 3383
   },
   "clans": [
@@ -823,6 +823,15 @@
         {
           "tag": "#CUURCV2QG",
           "name": "LoLiks",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0,
+          "decksUsedToday": 0
+        },
+        {
+          "tag": "#YGGY8P0",
+          "name": "Fernando",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -1100,33 +1109,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#82RY9JVJ2",
-          "name": "kramar",
-          "fame": 800,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#Y2YUVUPLC",
-          "name": "pironik04",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#GP82CPP08",
-          "name": "Фил",
-          "fame": 1000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 5,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#2Y09RJVLG",
           "name": "Antonis",
           "fame": 1025,
@@ -1150,6 +1132,15 @@
           "fame": 1175,
           "repairPoints": 0,
           "boatAttacks": 11,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#82RY9JVJ2",
+          "name": "kramar",
+          "fame": 1200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
           "decksUsed": 12,
           "decksUsedToday": 4
         },
@@ -1178,15 +1169,6 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#YVU2CJUCG",
-          "name": "mark",
-          "fame": 1400,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
           "decksUsedToday": 0
         },
         {
@@ -1235,6 +1217,24 @@
           "decksUsedToday": 0
         },
         {
+          "tag": "#GP82CPP08",
+          "name": "Фил",
+          "fame": 1600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 9,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#Y2YUVUPLC",
+          "name": "pironik04",
+          "fame": 1600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#GURVLVCY0",
           "name": "vobla",
           "fame": 1700,
@@ -1251,15 +1251,6 @@
           "boatAttacks": 0,
           "decksUsed": 12,
           "decksUsedToday": 4
-        },
-        {
-          "tag": "#2YRJ2UUVU",
-          "name": "OnlyGet",
-          "fame": 1700,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
         },
         {
           "tag": "#2QVUC8J2V",
@@ -1397,6 +1388,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#YVU2CJUCG",
+          "name": "mark",
+          "fame": 2200,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 11,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#VV9228QQ",
           "name": "forsink",
           "fame": 2300,
@@ -1422,9 +1422,18 @@
           "boatAttacks": 0,
           "decksUsed": 12,
           "decksUsedToday": 4
+        },
+        {
+          "tag": "#2YRJ2UUVU",
+          "name": "OnlyGet",
+          "fame": 2500,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
         }
       ],
-      "periodPoints": 14450,
+      "periodPoints": 17750,
       "clanScore": 3393
     },
     {
@@ -1543,20 +1552,20 @@
           "decksUsedToday": 2
         },
         {
-          "tag": "#8G80CP8GU",
-          "name": "Bruno Boll",
-          "fame": 600,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 3,
-          "decksUsedToday": 3
-        },
-        {
           "tag": "#PQQ8QJYC",
           "name": "007",
           "fame": 650,
           "repairPoints": 0,
           "boatAttacks": 2,
+          "decksUsed": 4,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#8G80CP8GU",
+          "name": "Bruno Boll",
+          "fame": 700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
           "decksUsed": 4,
           "decksUsedToday": 4
         },
@@ -1568,15 +1577,6 @@
           "boatAttacks": 0,
           "decksUsed": 6,
           "decksUsedToday": 2
-        },
-        {
-          "tag": "#8JR9VLP02",
-          "name": "Spz",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 8,
-          "decksUsed": 8,
-          "decksUsedToday": 0
         },
         {
           "tag": "#2UY0LJVQV",
@@ -1615,6 +1615,15 @@
           "decksUsedToday": 0
         },
         {
+          "tag": "#8JR9VLP02",
+          "name": "Spz",
+          "fame": 1025,
+          "repairPoints": 0,
+          "boatAttacks": 9,
+          "decksUsed": 9,
+          "decksUsedToday": 1
+        },
+        {
           "tag": "#822C0JRCU",
           "name": "Deyvson",
           "fame": 1100,
@@ -1630,15 +1639,6 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#8R2V8JVVJ",
-          "name": "sullivan",
-          "fame": 1100,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
           "decksUsedToday": 0
         },
         {
@@ -1660,39 +1660,12 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#82998P2Q9",
-          "name": "Blade",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#UVUJLGURP",
-          "name": "Raziel",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#RCGCLR082",
           "name": "TiuCorvin",
           "fame": 1200,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#Q28PJUPY9",
-          "name": "Mystic",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 6,
           "decksUsedToday": 0
         },
         {
@@ -1768,27 +1741,18 @@
           "decksUsedToday": 1
         },
         {
+          "tag": "#82998P2Q9",
+          "name": "Blade",
+          "fame": 1400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 8,
+          "decksUsedToday": 1
+        },
+        {
           "tag": "#20028R2QGQ",
           "name": "OZNER",
           "fame": 1400,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#V998QLRR8",
-          "name": "WaldirBraas",
-          "fame": 1400,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#2099L0RJGR",
-          "name": "golemaster",
-          "fame": 1450,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 8,
@@ -1840,6 +1804,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#8R2V8JVVJ",
+          "name": "sullivan",
+          "fame": 1700,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 11,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#2Q8UGRVV9",
           "name": "S.Mello",
           "fame": 1700,
@@ -1885,6 +1858,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#UVUJLGURP",
+          "name": "Raziel",
+          "fame": 1900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 11,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#VU8CP0Y00",
           "name": "sea de pegasu",
           "fame": 1900,
@@ -1903,8 +1885,26 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#Q28PJUPY9",
+          "name": "Mystic",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 10,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#LPPLVCGQ",
           "name": "imperador",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#V998QLRR8",
+          "name": "WaldirBraas",
           "fame": 2000,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -1924,6 +1924,15 @@
           "tag": "#C9VQV9RG8",
           "name": "TOPZ",
           "fame": 2050,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#2099L0RJGR",
+          "name": "golemaster",
+          "fame": 2100,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 12,
@@ -1966,7 +1975,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 15475,
+      "periodPoints": 19250,
       "clanScore": 3405
     },
     {
@@ -2175,15 +2184,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#YP0GV02GU",
-          "name": "arthurdiolivera",
-          "fame": 200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 1,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#CPVL0YJPC",
           "name": "Aerjay",
           "fame": 300,
@@ -2191,6 +2191,15 @@
           "boatAttacks": 0,
           "decksUsed": 3,
           "decksUsedToday": 0
+        },
+        {
+          "tag": "#YP0GV02GU",
+          "name": "arthurdiolivera",
+          "fame": 400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 2,
+          "decksUsedToday": 1
         },
         {
           "tag": "#PRC98PRU",
@@ -2337,15 +2346,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#JL0Y9P20",
-          "name": "Sabatoge",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#VLGRQ2VY",
           "name": "naruhito",
           "fame": 1200,
@@ -2371,15 +2371,6 @@
           "boatAttacks": 0,
           "decksUsed": 7,
           "decksUsedToday": 4
-        },
-        {
-          "tag": "#L00LR0YQV",
-          "name": "Bennalenni",
-          "fame": 1300,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 9,
-          "decksUsedToday": 1
         },
         {
           "tag": "#2RVY8YR9",
@@ -2418,13 +2409,13 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#8J08PRCV",
-          "name": "Tommy",
+          "tag": "#JL0Y9P20",
+          "name": "Sabatoge",
           "fame": 1700,
           "repairPoints": 0,
           "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
+          "decksUsed": 12,
+          "decksUsedToday": 4
         },
         {
           "tag": "#QLY8LVVQR",
@@ -2481,6 +2472,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#L00LR0YQV",
+          "name": "Bennalenni",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#PLPG0P2R2",
           "name": "Gerusoll",
           "fame": 2000,
@@ -2517,6 +2517,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#8J08PRCV",
+          "name": "Tommy",
+          "fame": 2350,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#8YUYJJRQV",
           "name": "hooverXblender",
           "fame": 2400,
@@ -2526,7 +2535,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 12250,
+      "periodPoints": 14300,
       "clanScore": 3370
     },
     {
@@ -2906,24 +2915,6 @@
           "decksUsedToday": 1
         },
         {
-          "tag": "#P8RL90PY9",
-          "name": "Нагибатор",
-          "fame": 1000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#8QPRYVJG2",
-          "name": "bogdan",
-          "fame": 1000,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#VG9VRRJLP",
           "name": "#Timon1",
           "fame": 1000,
@@ -2996,6 +2987,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#8QPRYVJG2",
+          "name": "bogdan",
+          "fame": 1400,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 11,
+          "decksUsedToday": 3
+        },
+        {
           "tag": "#UUCJCL0J9",
           "name": "Vorobets",
           "fame": 1450,
@@ -3005,13 +3005,13 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#98UUYY9L8",
-          "name": "Needings",
-          "fame": 1700,
+          "tag": "#P8RL90PY9",
+          "name": "Нагибатор",
+          "fame": 1500,
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 10,
-          "decksUsedToday": 2
+          "decksUsedToday": 3
         },
         {
           "tag": "#RJJ9P0RVJ",
@@ -3050,6 +3050,15 @@
           "decksUsedToday": 4
         },
         {
+          "tag": "#98UUYY9L8",
+          "name": "Needings",
+          "fame": 2000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
           "tag": "#29L9Y22VC",
           "name": "sasha414",
           "fame": 2100,
@@ -3059,7 +3068,7 @@
           "decksUsedToday": 4
         }
       ],
-      "periodPoints": 7750,
+      "periodPoints": 8950,
       "clanScore": 3334
     },
     {
@@ -3394,15 +3403,6 @@
           "decksUsedToday": 0
         },
         {
-          "tag": "#QJ920VG2C",
-          "name": "isak",
-          "fame": 700,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 4,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#JYRJ8QU8",
           "name": "Jonte",
           "fame": 800,
@@ -3421,33 +3421,6 @@
           "decksUsedToday": 1
         },
         {
-          "tag": "#CQCUPGGG",
-          "name": "Bjögga",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 7,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#JVR90JY",
-          "name": "Mr.HamiD",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 8,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#J2R9RRRG",
-          "name": "N3lson",
-          "fame": 900,
-          "repairPoints": 0,
-          "boatAttacks": 4,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#QC888G0Q2",
           "name": "Ms. vitlök",
           "fame": 1000,
@@ -3455,6 +3428,15 @@
           "boatAttacks": 12,
           "decksUsed": 12,
           "decksUsedToday": 4
+        },
+        {
+          "tag": "#QJ920VG2C",
+          "name": "isak",
+          "fame": 1000,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 6,
+          "decksUsedToday": 2
         },
         {
           "tag": "#CVYL9CR92",
@@ -3475,6 +3457,15 @@
           "decksUsedToday": 0
         },
         {
+          "tag": "#CQCUPGGG",
+          "name": "Bjögga",
+          "fame": 1100,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 9,
+          "decksUsedToday": 2
+        },
+        {
           "tag": "#VGPYCR0JG",
           "name": "Rasse08;)",
           "fame": 1100,
@@ -3482,6 +3473,15 @@
           "boatAttacks": 0,
           "decksUsed": 7,
           "decksUsedToday": 3
+        },
+        {
+          "tag": "#J2R9RRRG",
+          "name": "N3lson",
+          "fame": 1100,
+          "repairPoints": 0,
+          "boatAttacks": 4,
+          "decksUsed": 10,
+          "decksUsedToday": 2
         },
         {
           "tag": "#URUQ09LVG",
@@ -3504,15 +3504,6 @@
         {
           "tag": "#20CRLUGCP9",
           "name": "BjalkenX",
-          "fame": 1200,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
-          "tag": "#VJ9GP8UJ8",
-          "name": "amj",
           "fame": 1200,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -3556,13 +3547,13 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#U2YJV2R2G",
-          "name": "Hejhadi1",
-          "fame": 1450,
+          "tag": "#JVR90JY",
+          "name": "Mr.HamiD",
+          "fame": 1400,
           "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 1
+          "boatAttacks": 12,
+          "decksUsed": 12,
+          "decksUsedToday": 4
         },
         {
           "tag": "#YPCURPPY2",
@@ -3610,6 +3601,24 @@
           "decksUsedToday": 1
         },
         {
+          "tag": "#VJ9GP8UJ8",
+          "name": "amj",
+          "fame": 1600,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
+        },
+        {
+          "tag": "#U2YJV2R2G",
+          "name": "Hejhadi1",
+          "fame": 1650,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 10,
+          "decksUsedToday": 3
+        },
+        {
           "tag": "#PPJPY09GP",
           "name": "BjalkenGG",
           "fame": 1700,
@@ -3628,15 +3637,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#20VYLRPCYG",
-          "name": "OG27",
-          "fame": 1700,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 9,
-          "decksUsedToday": 1
-        },
-        {
           "tag": "#GYJVQYR",
           "name": "Adam",
           "fame": 1800,
@@ -3646,15 +3646,6 @@
           "decksUsedToday": 4
         },
         {
-          "tag": "#P0CV8LUY",
-          "name": "Gideon",
-          "fame": 1800,
-          "repairPoints": 0,
-          "boatAttacks": 0,
-          "decksUsed": 8,
-          "decksUsedToday": 0
-        },
-        {
           "tag": "#8VV8GGGPY",
           "name": "Leo",
           "fame": 1900,
@@ -3662,6 +3653,15 @@
           "boatAttacks": 0,
           "decksUsed": 12,
           "decksUsedToday": 4
+        },
+        {
+          "tag": "#P0CV8LUY",
+          "name": "Gideon",
+          "fame": 1900,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 9,
+          "decksUsedToday": 1
         },
         {
           "tag": "#PPUUULVU2",
@@ -3743,9 +3743,18 @@
           "boatAttacks": 0,
           "decksUsed": 12,
           "decksUsedToday": 4
+        },
+        {
+          "tag": "#20VYLRPCYG",
+          "name": "OG27",
+          "fame": 2300,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 12,
+          "decksUsedToday": 4
         }
       ],
-      "periodPoints": 14250,
+      "periodPoints": 16750,
       "clanScore": 3383
     }
   ],

@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-26T20:13:17Z",
+      "type": "joined",
+      "tag": "#CUJU9JL2Q",
+      "name": "#freeshmurda",
+      "role": "member"
+    },
+    {
       "date": "2026-12-25T20:41:37Z",
       "type": "joined",
       "tag": "#JYRJ8QU8",
@@ -2114,13 +2121,6 @@
       "type": "left",
       "tag": "#2QQ9UQRRG",
       "name": "Biffen",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-02T18:46:23Z",
-      "type": "left",
-      "tag": "#CJ228LGG9",
-      "name": "PNystrom",
       "role": "member"
     }
   ]

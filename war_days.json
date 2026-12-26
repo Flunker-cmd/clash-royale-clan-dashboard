@@ -742,7 +742,7 @@
       }
     },
     "3": {
-      "updated": "2026-12-26T15:46:32Z",
+      "updated": "2026-12-26T20:13:17Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -904,6 +904,11 @@
           "base": 2,
           "decks": 0
         },
+        "#CUJU9JL2Q": {
+          "name": "#freeshmurda",
+          "base": 0,
+          "decks": 1
+        },
         "#VG80PULPP": {
           "name": "Monce",
           "base": 1,
@@ -919,29 +924,9 @@
           "base": 4,
           "decks": 0
         },
-        "#CVYL9CR92": {
-          "name": "A19",
-          "base": 3,
-          "decks": 0
-        },
-        "#UUGUL0JJR": {
-          "name": "Padlarn",
-          "base": 5,
-          "decks": 0
-        },
         "#QJ920VG2C": {
           "name": "isak",
           "base": 4,
-          "decks": 0
-        },
-        "#QC888G0Q2": {
-          "name": "Ms. vitlök",
-          "base": 8,
-          "decks": 1
-        },
-        "#YPCURPPY2": {
-          "name": "BullyMeILLc|_|M",
-          "base": 8,
           "decks": 0
         },
         "#JYRJ8QU8": {
@@ -969,15 +954,25 @@
           "base": 8,
           "decks": 0
         },
-        "#VGPYCR0JG": {
-          "name": "Rasse08;)",
-          "base": 4,
-          "decks": 2
+        "#QC888G0Q2": {
+          "name": "Ms. vitlök",
+          "base": 8,
+          "decks": 4
+        },
+        "#CVYL9CR92": {
+          "name": "A19",
+          "base": 3,
+          "decks": 3
         },
         "#PYV2QVJ": {
           "name": "Tobster",
           "base": 8,
           "decks": 0
+        },
+        "#VGPYCR0JG": {
+          "name": "Rasse08;)",
+          "base": 4,
+          "decks": 3
         },
         "#URUQ09LVG": {
           "name": "wisely",
@@ -999,11 +994,6 @@
           "base": 8,
           "decks": 0
         },
-        "#U2YJV2R2G": {
-          "name": "Hejhadi1",
-          "base": 7,
-          "decks": 0
-        },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
           "base": 8,
@@ -1019,20 +1009,25 @@
           "base": 8,
           "decks": 4
         },
-        "#VCYPG98JG": {
-          "name": "OGDUNEDAN",
+        "#UUGUL0JJR": {
+          "name": "Padlarn",
+          "base": 5,
+          "decks": 4
+        },
+        "#U2YJV2R2G": {
+          "name": "Hejhadi1",
+          "base": 7,
+          "decks": 1
+        },
+        "#YPCURPPY2": {
+          "name": "BullyMeILLc|_|M",
           "base": 8,
-          "decks": 0
+          "decks": 4
         },
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 8,
           "decks": 0
-        },
-        "#PRVR9J9": {
-          "name": "Limpan",
-          "base": 8,
-          "decks": 1
         },
         "#CC0JPP0UL": {
           "name": "slinky",
@@ -1044,15 +1039,20 @@
           "base": 4,
           "decks": 4
         },
-        "#Q8Q0QQ9JY": {
-          "name": "sariya",
+        "#VCYPG98JG": {
+          "name": "OGDUNEDAN",
           "base": 8,
-          "decks": 3
+          "decks": 1
         },
         "#PPJPY09GP": {
           "name": "BjalkenGG",
           "base": 8,
           "decks": 0
+        },
+        "#Q8Q0QQ9JY": {
+          "name": "sariya",
+          "base": 8,
+          "decks": 4
         },
         "#20VYLRPCYG": {
           "name": "OG27",
@@ -1069,11 +1069,6 @@
           "base": 8,
           "decks": 0
         },
-        "#V882JC088": {
-          "name": "Teddaren",
-          "base": 8,
-          "decks": 3
-        },
         "#8VV8GGGPY": {
           "name": "Leo",
           "base": 8,
@@ -1081,6 +1076,16 @@
         },
         "#PPUUULVU2": {
           "name": "Julia",
+          "base": 8,
+          "decks": 4
+        },
+        "#V882JC088": {
+          "name": "Teddaren",
+          "base": 8,
+          "decks": 4
+        },
+        "#PRVR9J9": {
+          "name": "Limpan",
           "base": 8,
           "decks": 4
         },
@@ -1094,11 +1099,6 @@
           "base": 8,
           "decks": 4
         },
-        "#G0JQ08299": {
-          "name": "Tren 9",
-          "base": 8,
-          "decks": 3
-        },
         "#CVGCRRCR2": {
           "name": "Nnea",
           "base": 8,
@@ -1106,6 +1106,11 @@
         },
         "#P2VVLPGUJ": {
           "name": "Gabro",
+          "base": 8,
+          "decks": 4
+        },
+        "#G0JQ08299": {
+          "name": "Tren 9",
           "base": 8,
           "decks": 4
         },

@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-27T13:41:19Z",
+      "type": "joined",
+      "tag": "#9UPPJRGQP",
+      "name": "cetl",
+      "role": "member"
+    },
+    {
       "date": "2026-12-26T20:13:17Z",
       "type": "joined",
       "tag": "#CUJU9JL2Q",
@@ -2114,13 +2121,6 @@
       "type": "joined",
       "tag": "#V0Q80VPPR",
       "name": "UwU",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-02T18:46:23Z",
-      "type": "left",
-      "tag": "#2QQ9UQRRG",
-      "name": "Biffen",
       "role": "member"
     }
   ]

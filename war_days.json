@@ -1122,7 +1122,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-27T18:58:25Z",
+      "updated": "2026-12-27T22:59:27Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -1304,11 +1304,6 @@
           "base": 6,
           "decks": 0
         },
-        "#2L8V08QLL": {
-          "name": "Bossebus123",
-          "base": 5,
-          "decks": 2
-        },
         "#VQ209LGVR": {
           "name": "Balle",
           "base": 4,
@@ -1322,16 +1317,6 @@
         "#PVCVQYJ0": {
           "name": "Lexagon",
           "base": 8,
-          "decks": 0
-        },
-        "#JYRJ8QU8": {
-          "name": "Jonte",
-          "base": 8,
-          "decks": 0
-        },
-        "#CQCUPGGG": {
-          "name": "Bjögga",
-          "base": 11,
           "decks": 0
         },
         "#JVR90JY": {
@@ -1348,6 +1333,11 @@
           "name": "A19",
           "base": 6,
           "decks": 2
+        },
+        "#2L8V08QLL": {
+          "name": "Bossebus123",
+          "base": 5,
+          "decks": 4
         },
         "#J2R9RRRG": {
           "name": "N3lson",
@@ -1389,6 +1379,11 @@
           "base": 12,
           "decks": 0
         },
+        "#JYRJ8QU8": {
+          "name": "Jonte",
+          "base": 8,
+          "decks": 4
+        },
         "#PLPR0UPC9": {
           "name": "luckzter",
           "base": 12,
@@ -1403,11 +1398,6 @@
           "name": "MEGABAENIS",
           "base": 8,
           "decks": 4
-        },
-        "#VCYPG98JG": {
-          "name": "OGDUNEDAN",
-          "base": 12,
-          "decks": 1
         },
         "#8LUY80VVG": {
           "name": "fritzl",
@@ -1429,15 +1419,10 @@
           "base": 12,
           "decks": 0
         },
-        "#G0JQ08299": {
-          "name": "Tren 9",
-          "base": 12,
-          "decks": 0
-        },
-        "#PRVR9J9": {
-          "name": "Limpan",
-          "base": 12,
-          "decks": 2
+        "#CQCUPGGG": {
+          "name": "Bjögga",
+          "base": 11,
+          "decks": 4
         },
         "#YPCURPPY2": {
           "name": "BullyMeILLc|_|M",
@@ -1461,6 +1446,16 @@
         },
         "#V882JC088": {
           "name": "Teddaren",
+          "base": 12,
+          "decks": 4
+        },
+        "#PRVR9J9": {
+          "name": "Limpan",
+          "base": 12,
+          "decks": 4
+        },
+        "#VCYPG98JG": {
+          "name": "OGDUNEDAN",
           "base": 12,
           "decks": 4
         },
@@ -1496,6 +1491,11 @@
         },
         "#20VYLRPCYG": {
           "name": "OG27",
+          "base": 12,
+          "decks": 4
+        },
+        "#G0JQ08299": {
+          "name": "Tren 9",
           "base": 12,
           "decks": 4
         },

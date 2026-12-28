@@ -1122,7 +1122,7 @@
       }
     },
     "4": {
-      "updated": "2026-12-27T22:59:27Z",
+      "updated": "2026-12-28T02:58:20Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -1269,11 +1269,6 @@
           "base": 0,
           "decks": 0
         },
-        "#Y2GUUGQYV": {
-          "name": "Twisted",
-          "base": 0,
-          "decks": 0
-        },
         "#C9V9QPGLC": {
           "name": "Felipe",
           "base": 0,
@@ -1289,6 +1284,11 @@
           "base": 2,
           "decks": 0
         },
+        "#Y2GUUGQYV": {
+          "name": "Twisted",
+          "base": 0,
+          "decks": 1
+        },
         "#VG80PULPP": {
           "name": "Monce",
           "base": 2,
@@ -1297,7 +1297,7 @@
         "#CUJU9JL2Q": {
           "name": "#freeshmurda",
           "base": 1,
-          "decks": 1
+          "decks": 2
         },
         "#Y9CG89R": {
           "name": "marcus king",
@@ -1354,11 +1354,6 @@
           "base": 8,
           "decks": 4
         },
-        "#VJ9GP8UJ8": {
-          "name": "amj",
-          "base": 12,
-          "decks": 2
-        },
         "#QJ920VG2C": {
           "name": "isak",
           "base": 6,
@@ -1369,15 +1364,10 @@
           "base": 11,
           "decks": 4
         },
-        "#2G9PV0LQ0": {
-          "name": "Thabet",
+        "#VJ9GP8UJ8": {
+          "name": "amj",
           "base": 12,
-          "decks": 0
-        },
-        "#URUQ09LVG": {
-          "name": "wisely",
-          "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#JYRJ8QU8": {
           "name": "Jonte",
@@ -1429,6 +1419,11 @@
           "base": 12,
           "decks": 4
         },
+        "#URUQ09LVG": {
+          "name": "wisely",
+          "base": 12,
+          "decks": 3
+        },
         "#20CRLUGCP9": {
           "name": "BjalkenX",
           "base": 12,
@@ -1438,11 +1433,6 @@
           "name": "BRUNO",
           "base": 12,
           "decks": 4
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 12,
-          "decks": 0
         },
         "#V882JC088": {
           "name": "Teddaren",
@@ -1479,6 +1469,11 @@
           "base": 12,
           "decks": 4
         },
+        "#2G9PV0LQ0": {
+          "name": "Thabet",
+          "base": 12,
+          "decks": 4
+        },
         "#CVGCRRCR2": {
           "name": "Nnea",
           "base": 12,
@@ -1501,6 +1496,11 @@
         },
         "#PPJPY09GP": {
           "name": "BjalkenGG",
+          "base": 12,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
           "base": 12,
           "decks": 4
         }

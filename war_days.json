@@ -1302,7 +1302,7 @@
         "#Y9CG89R": {
           "name": "marcus king",
           "base": 6,
-          "decks": 0
+          "decks": 4
         },
         "#VQ209LGVR": {
           "name": "Balle",
@@ -1327,7 +1327,7 @@
         "#CC0JPP0UL": {
           "name": "slinky",
           "base": 8,
-          "decks": 0
+          "decks": 4
         },
         "#CVYL9CR92": {
           "name": "A19",
@@ -1347,7 +1347,7 @@
         "#GYJVQYR": {
           "name": "Adam",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#VGPYCR0JG": {
           "name": "Rasse08;)",
@@ -1407,7 +1407,7 @@
         "#8CVLPV9YR": {
           "name": "Piggelin",
           "base": 12,
-          "decks": 0
+          "decks": 4
         },
         "#CQCUPGGG": {
           "name": "Bjögga",
@@ -1422,7 +1422,7 @@
         "#URUQ09LVG": {
           "name": "wisely",
           "base": 12,
-          "decks": 3
+          "decks": 4
         },
         "#20CRLUGCP9": {
           "name": "BjalkenX",
@@ -1506,5 +1506,7 @@
         }
       }
     }
-  }
+  },
+  "finished": true,
+  "seasonId": 139
 }

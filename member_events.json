@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2026-12-29T04:44:02Z",
+      "type": "joined",
+      "tag": "#222Q0RLCU8",
+      "name": "Claude",
+      "role": "member"
+    },
+    {
       "date": "2026-12-28T22:45:56Z",
       "type": "joined",
       "tag": "#P8LVYR8J",
@@ -2114,13 +2121,6 @@
       "type": "joined",
       "tag": "#UG0LPCL",
       "name": "FC GUNNER",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-05T16:32:08Z",
-      "type": "left",
-      "tag": "#UVVYVLGUC",
-      "name": "ETM",
       "role": "member"
     }
   ]

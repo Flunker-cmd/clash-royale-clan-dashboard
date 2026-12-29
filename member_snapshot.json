@@ -1,7 +1,23 @@
 {
+  "#P0CV8LUY": {
+    "name": "Gideon",
+    "role": "elder"
+  },
+  "#QJ920VG2C": {
+    "name": "isak",
+    "role": "member"
+  },
   "#JVR90JY": {
     "name": "Mr.HamiD",
     "role": "member"
+  },
+  "#G0JQ08299": {
+    "name": "Tren 9",
+    "role": "elder"
+  },
+  "#8VV8GGGPY": {
+    "name": "Leo",
+    "role": "elder"
   },
   "#UVJU8Q90V": {
     "name": "WilliR5",
@@ -10,14 +26,6 @@
   "#8CVLPV9YR": {
     "name": "Piggelin",
     "role": "elder"
-  },
-  "#8VV8GGGPY": {
-    "name": "Leo",
-    "role": "elder"
-  },
-  "#QJ920VG2C": {
-    "name": "isak",
-    "role": "member"
   },
   "#2L8V08QLL": {
     "name": "Bossebus123",
@@ -43,14 +51,6 @@
     "name": "Bjögga",
     "role": "coLeader"
   },
-  "#G0JQ08299": {
-    "name": "Tren 9",
-    "role": "elder"
-  },
-  "#P0CV8LUY": {
-    "name": "Gideon",
-    "role": "elder"
-  },
   "#PPUUULVU2": {
     "name": "Julia",
     "role": "elder"
@@ -67,16 +67,16 @@
     "name": "amj",
     "role": "elder"
   },
+  "#CUJU9JL2Q": {
+    "name": "#freeshmurda",
+    "role": "member"
+  },
   "#PRVR9J9": {
     "name": "Limpan",
     "role": "elder"
   },
   "#JYRJ8QU8": {
     "name": "Jonte",
-    "role": "member"
-  },
-  "#CUJU9JL2Q": {
-    "name": "#freeshmurda",
     "role": "member"
   },
   "#20VYLRPCYG": {
@@ -131,6 +131,10 @@
     "name": "N3lson",
     "role": "leader"
   },
+  "#P8LVYR8J": {
+    "name": "Edin",
+    "role": "member"
+  },
   "#20U2C9QLGG": {
     "name": "Wader",
     "role": "elder"
@@ -138,10 +142,6 @@
   "#CC0JPP0UL": {
     "name": "slinky",
     "role": "elder"
-  },
-  "#P8LVYR8J": {
-    "name": "Edin",
-    "role": "member"
   },
   "#CVGCRRCR2": {
     "name": "Nnea",
@@ -193,6 +193,10 @@
   },
   "#YYYCR2Q88": {
     "name": "ball",
+    "role": "member"
+  },
+  "#222Q0RLCU8": {
+    "name": "Claude",
     "role": "member"
   }
 }

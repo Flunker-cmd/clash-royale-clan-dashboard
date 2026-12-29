@@ -662,7 +662,7 @@
         "repairPoints": 0,
         "boatAttacks": 0,
         "decksUsed": 0,
-        "decksUsedToday": 2
+        "decksUsedToday": 4
       },
       {
         "tag": "#Y2GUUGQYV",
@@ -757,6 +757,15 @@
       {
         "tag": "#JYRJ8QU8",
         "name": "Jonte",
+        "fame": 0,
+        "repairPoints": 0,
+        "boatAttacks": 0,
+        "decksUsed": 0,
+        "decksUsedToday": 0
+      },
+      {
+        "tag": "#222Q0RLCU8",
+        "name": "Claude",
         "fame": 0,
         "repairPoints": 0,
         "boatAttacks": 0,
@@ -953,7 +962,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#29R80PPC8",
@@ -1025,7 +1034,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#LJQLCRUVP",
@@ -1882,7 +1891,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#VVRULYY28",
@@ -1909,7 +1918,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#8VRG8RUJV",
@@ -2017,7 +2026,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         },
         {
           "tag": "#RP00VYGV",
@@ -2125,7 +2134,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 0
+          "decksUsedToday": 4
         }
       ],
       "periodPoints": 0,
@@ -2226,7 +2235,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 1
+          "decksUsedToday": 3
         },
         {
           "tag": "#J92JYVUUY",
@@ -2555,6 +2564,15 @@
         {
           "tag": "#VRU9YLGC",
           "name": "parker_sch",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0,
+          "decksUsedToday": 0
+        },
+        {
+          "tag": "#PQYPLUCQV",
+          "name": "Maxrq1594",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,
@@ -3940,7 +3958,7 @@
           "repairPoints": 0,
           "boatAttacks": 0,
           "decksUsed": 0,
-          "decksUsedToday": 2
+          "decksUsedToday": 4
         },
         {
           "tag": "#Y2GUUGQYV",
@@ -4035,6 +4053,15 @@
         {
           "tag": "#JYRJ8QU8",
           "name": "Jonte",
+          "fame": 0,
+          "repairPoints": 0,
+          "boatAttacks": 0,
+          "decksUsed": 0,
+          "decksUsedToday": 0
+        },
+        {
+          "tag": "#222Q0RLCU8",
+          "name": "Claude",
           "fame": 0,
           "repairPoints": 0,
           "boatAttacks": 0,

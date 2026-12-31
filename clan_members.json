@@ -4,7 +4,7 @@
   "type": "open",
   "description": "Vi kör Clan Wars, joina inte om du inte spelar CW torsdag till Söndag. vi är en Aktiv Klan! Code: RoyaleAPI",
   "badgeId": 16000062,
-  "clanScore": 132442,
+  "clanScore": 132447,
   "clanWarTrophies": 3393,
   "location": {
     "id": 57000225,
@@ -13,12 +13,84 @@
     "countryCode": "SE"
   },
   "requiredTrophies": 3000,
-  "donationsPerWeek": 6722,
+  "donationsPerWeek": 6812,
   "clanChestStatus": "inactive",
   "clanChestLevel": 1,
   "clanChestMaxLevel": 0,
   "members": 50,
   "memberList": [
+    {
+      "tag": "#P0CV8LUY",
+      "name": "Gideon",
+      "role": "elder",
+      "lastSeen": "20261231T020435.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 1,
+      "previousClanRank": 7,
+      "donations": 112,
+      "donationsReceived": 240,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#CUJU9JL2Q",
+      "name": "#freeshmurda",
+      "role": "member",
+      "lastSeen": "20261231T015949.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 2,
+      "previousClanRank": 10,
+      "donations": 31,
+      "donationsReceived": 200,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#JVR90JY",
+      "name": "Mr.HamiD",
+      "role": "member",
+      "lastSeen": "20261231T005930.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 3,
+      "previousClanRank": 14,
+      "donations": 116,
+      "donationsReceived": 120,
+      "clanChestPoints": 0
+    },
+    {
+      "tag": "#PPUUULVU2",
+      "name": "Julia",
+      "role": "elder",
+      "lastSeen": "20261231T005112.000Z",
+      "expLevel": 0,
+      "trophies": 14000,
+      "arena": {
+        "id": 54000144,
+        "name": "Spirit Square",
+        "rawName": "Arena_L18"
+      },
+      "clanRank": 4,
+      "previousClanRank": 6,
+      "donations": 168,
+      "donationsReceived": 240,
+      "clanChestPoints": 0
+    },
     {
       "tag": "#8VV8GGGPY",
       "name": "Leo",
@@ -31,8 +103,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 1,
-      "previousClanRank": 7,
+      "clanRank": 5,
+      "previousClanRank": 9,
       "donations": 176,
       "donationsReceived": 240,
       "clanChestPoints": 0
@@ -49,8 +121,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 2,
-      "previousClanRank": 4,
+      "clanRank": 6,
+      "previousClanRank": 11,
       "donations": 86,
       "donationsReceived": 0,
       "clanChestPoints": 0
@@ -67,28 +139,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 3,
-      "previousClanRank": 10,
+      "clanRank": 7,
+      "previousClanRank": 13,
       "donations": 178,
       "donationsReceived": 280,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#PPUUULVU2",
-      "name": "Julia",
-      "role": "elder",
-      "lastSeen": "20261230T231613.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 4,
-      "previousClanRank": 5,
-      "donations": 168,
-      "donationsReceived": 240,
       "clanChestPoints": 0
     },
     {
@@ -103,8 +157,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 5,
-      "previousClanRank": 15,
+      "clanRank": 8,
+      "previousClanRank": 16,
       "donations": 310,
       "donationsReceived": 240,
       "clanChestPoints": 0
@@ -121,46 +175,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 6,
-      "previousClanRank": 11,
+      "clanRank": 9,
+      "previousClanRank": 8,
       "donations": 230,
       "donationsReceived": 0,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#JVR90JY",
-      "name": "Mr.HamiD",
-      "role": "member",
-      "lastSeen": "20261230T222058.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 7,
-      "previousClanRank": 1,
-      "donations": 116,
-      "donationsReceived": 120,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#P0CV8LUY",
-      "name": "Gideon",
-      "role": "elder",
-      "lastSeen": "20261230T212133.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 8,
-      "previousClanRank": 2,
-      "donations": 112,
-      "donationsReceived": 200,
       "clanChestPoints": 0
     },
     {
@@ -175,8 +193,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 9,
-      "previousClanRank": 12,
+      "clanRank": 10,
+      "previousClanRank": 15,
       "donations": 100,
       "donationsReceived": 192,
       "clanChestPoints": 0
@@ -193,8 +211,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 10,
-      "previousClanRank": 6,
+      "clanRank": 11,
+      "previousClanRank": 2,
       "donations": 300,
       "donationsReceived": 200,
       "clanChestPoints": 0
@@ -211,8 +229,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 11,
-      "previousClanRank": 16,
+      "clanRank": 12,
+      "previousClanRank": 5,
       "donations": 252,
       "donationsReceived": 200,
       "clanChestPoints": 0
@@ -229,8 +247,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 12,
-      "previousClanRank": 14,
+      "clanRank": 13,
+      "previousClanRank": 3,
       "donations": 0,
       "donationsReceived": 0,
       "clanChestPoints": 0
@@ -247,8 +265,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 13,
-      "previousClanRank": 8,
+      "clanRank": 14,
+      "previousClanRank": 1,
       "donations": 251,
       "donationsReceived": 280,
       "clanChestPoints": 0
@@ -265,8 +283,8 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 14,
-      "previousClanRank": 13,
+      "clanRank": 15,
+      "previousClanRank": 12,
       "donations": 244,
       "donationsReceived": 40,
       "clanChestPoints": 0
@@ -283,28 +301,10 @@
         "name": "Spirit Square",
         "rawName": "Arena_L18"
       },
-      "clanRank": 15,
-      "previousClanRank": 9,
+      "clanRank": 16,
+      "previousClanRank": 4,
       "donations": 0,
       "donationsReceived": 0,
-      "clanChestPoints": 0
-    },
-    {
-      "tag": "#CUJU9JL2Q",
-      "name": "#freeshmurda",
-      "role": "member",
-      "lastSeen": "20261230T115657.000Z",
-      "expLevel": 0,
-      "trophies": 14000,
-      "arena": {
-        "id": 54000144,
-        "name": "Spirit Square",
-        "rawName": "Arena_L18"
-      },
-      "clanRank": 16,
-      "previousClanRank": 3,
-      "donations": 31,
-      "donationsReceived": 200,
       "clanChestPoints": 0
     },
     {
@@ -329,7 +329,7 @@
       "tag": "#VJ9GP8UJ8",
       "name": "amj",
       "role": "elder",
-      "lastSeen": "20261230T034610.000Z",
+      "lastSeen": "20261231T061748.000Z",
       "expLevel": 0,
       "trophies": 13807,
       "arena": {
@@ -365,7 +365,7 @@
       "tag": "#JYRJ8QU8",
       "name": "Jonte",
       "role": "member",
-      "lastSeen": "20261230T154400.000Z",
+      "lastSeen": "20261231T004634.000Z",
       "expLevel": 0,
       "trophies": 13638,
       "arena": {
@@ -383,7 +383,7 @@
       "tag": "#20VYLRPCYG",
       "name": "OG27",
       "role": "coLeader",
-      "lastSeen": "20261230T232621.000Z",
+      "lastSeen": "20261231T013446.000Z",
       "expLevel": 0,
       "trophies": 13340,
       "arena": {
@@ -401,7 +401,7 @@
       "tag": "#2G9PV0LQ0",
       "name": "Thabet",
       "role": "elder",
-      "lastSeen": "20261229T165626.000Z",
+      "lastSeen": "20261231T065150.000Z",
       "expLevel": 0,
       "trophies": 13095,
       "arena": {
@@ -491,9 +491,9 @@
       "tag": "#PPJPY09GP",
       "name": "BjalkenGG",
       "role": "coLeader",
-      "lastSeen": "20261230T213007.000Z",
+      "lastSeen": "20261231T061037.000Z",
       "expLevel": 0,
-      "trophies": 12252,
+      "trophies": 12251,
       "arena": {
         "id": 54000141,
         "name": "Magic Academy",
@@ -501,8 +501,8 @@
       },
       "clanRank": 27,
       "previousClanRank": 27,
-      "donations": 500,
-      "donationsReceived": 320,
+      "donations": 530,
+      "donationsReceived": 330,
       "clanChestPoints": 0
     },
     {
@@ -527,9 +527,9 @@
       "tag": "#PLPR0UPC9",
       "name": "luckzter",
       "role": "member",
-      "lastSeen": "20261230T224633.000Z",
+      "lastSeen": "20261231T001616.000Z",
       "expLevel": 0,
-      "trophies": 11309,
+      "trophies": 11278,
       "arena": {
         "id": 54000131,
         "name": "Musketeer Street",
@@ -617,9 +617,9 @@
       "tag": "#J2R9RRRG",
       "name": "N3lson",
       "role": "leader",
-      "lastSeen": "20261230T140630.000Z",
+      "lastSeen": "20261231T063814.000Z",
       "expLevel": 0,
-      "trophies": 11030,
+      "trophies": 11060,
       "arena": {
         "id": 54000131,
         "name": "Musketeer Street",
@@ -627,7 +627,7 @@
       },
       "clanRank": 34,
       "previousClanRank": 34,
-      "donations": 328,
+      "donations": 368,
       "donationsReceived": 320,
       "clanChestPoints": 0
     },
@@ -779,9 +779,9 @@
       "tag": "#VCYPG98JG",
       "name": "OGDUNEDAN",
       "role": "elder",
-      "lastSeen": "20261230T232533.000Z",
+      "lastSeen": "20261231T015436.000Z",
       "expLevel": 0,
-      "trophies": 9296,
+      "trophies": 9323,
       "arena": {
         "id": 54000020,
         "name": "Valkalla",
@@ -833,7 +833,7 @@
       "tag": "#Q8Q0QQ9JY",
       "name": "sariya",
       "role": "member",
-      "lastSeen": "20261230T233538.000Z",
+      "lastSeen": "20261230T235615.000Z",
       "expLevel": 0,
       "trophies": 5881,
       "arena": {
@@ -869,7 +869,7 @@
       "tag": "#20CRLUGCP9",
       "name": "BjalkenX",
       "role": "elder",
-      "lastSeen": "20261230T213420.000Z",
+      "lastSeen": "20261231T060341.000Z",
       "expLevel": 0,
       "trophies": 5100,
       "arena": {
@@ -878,9 +878,9 @@
         "rawName": "Arena_L1"
       },
       "clanRank": 48,
-      "previousClanRank": 48,
-      "donations": 90,
-      "donationsReceived": 240,
+      "previousClanRank": 49,
+      "donations": 100,
+      "donationsReceived": 260,
       "clanChestPoints": 0
     },
     {
@@ -896,7 +896,7 @@
         "rawName": "Arena_L1"
       },
       "clanRank": 49,
-      "previousClanRank": 49,
+      "previousClanRank": 48,
       "donations": 156,
       "donationsReceived": 160,
       "clanChestPoints": 0
@@ -905,9 +905,9 @@
       "tag": "#222Q0RLCU8",
       "name": "Claude",
       "role": "member",
-      "lastSeen": "20261230T195007.000Z",
+      "lastSeen": "20261231T063559.000Z",
       "expLevel": 0,
-      "trophies": 3430,
+      "trophies": 3577,
       "arena": {
         "id": 54000024,
         "name": "Electro Valley",
@@ -915,8 +915,8 @@
       },
       "clanRank": 50,
       "previousClanRank": 50,
-      "donations": 0,
-      "donationsReceived": 240,
+      "donations": 10,
+      "donationsReceived": 260,
       "clanChestPoints": 0
     }
   ]

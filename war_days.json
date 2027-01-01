@@ -2,7 +2,7 @@
   "warKey": "3:24",
   "days": {
     "1": {
-      "updated": "2026-12-31T21:59:11Z",
+      "updated": "2027-01-01T02:55:12Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -71,11 +71,6 @@
         },
         "#VRRRPCP9Q": {
           "name": "stanley.kucinsk",
-          "base": 0,
-          "decks": 0
-        },
-        "#2G9PV0LQ0": {
-          "name": "Thabet",
           "base": 0,
           "decks": 0
         },
@@ -269,16 +264,6 @@
           "base": 0,
           "decks": 1
         },
-        "#U2YJV2R2G": {
-          "name": "Hejhadi1",
-          "base": 0,
-          "decks": 2
-        },
-        "#YPCURPPY2": {
-          "name": "BullyMeILLc|_|M",
-          "base": 0,
-          "decks": 2
-        },
         "#Q8Q0QQ9JY": {
           "name": "sariya",
           "base": 0,
@@ -288,6 +273,11 @@
           "name": "ball",
           "base": 0,
           "decks": 1
+        },
+        "#YPCURPPY2": {
+          "name": "BullyMeILLc|_|M",
+          "base": 0,
+          "decks": 3
         },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
@@ -331,6 +321,11 @@
         },
         "#P2VVLPGUJ": {
           "name": "Gabro",
+          "base": 0,
+          "decks": 4
+        },
+        "#U2YJV2R2G": {
+          "name": "Hejhadi1",
           "base": 0,
           "decks": 4
         },
@@ -416,6 +411,11 @@
         },
         "#J2R9RRRG": {
           "name": "N3lson",
+          "base": 0,
+          "decks": 4
+        },
+        "#2G9PV0LQ0": {
+          "name": "Thabet",
           "base": 0,
           "decks": 4
         },

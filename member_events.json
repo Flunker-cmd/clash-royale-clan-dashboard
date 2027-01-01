@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2027-01-01T11:29:24Z",
+      "type": "joined",
+      "tag": "#VUVLQ8QL8",
+      "name": "okexaman",
+      "role": "member"
+    },
+    {
       "date": "2026-12-31T21:59:11Z",
       "type": "left",
       "tag": "#Y9CG89R",
@@ -2114,13 +2121,6 @@
       "type": "joined",
       "tag": "#V0P0RYLYP",
       "name": "pille",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-05T22:58:07Z",
-      "type": "joined",
-      "tag": "#20QJP08U28",
-      "name": "stupidmonkey",
       "role": "member"
     }
   ]

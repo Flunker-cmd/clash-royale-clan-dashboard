@@ -2,6 +2,27 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2027-01-02T07:58:50Z",
+      "type": "joined",
+      "tag": "#229RPYCUR8",
+      "name": "Flakaloy",
+      "role": "member"
+    },
+    {
+      "date": "2027-01-02T07:58:50Z",
+      "type": "joined",
+      "tag": "#V8C22RQR2",
+      "name": "tigge",
+      "role": "member"
+    },
+    {
+      "date": "2027-01-02T07:58:50Z",
+      "type": "left",
+      "tag": "#VUVLQ8QL8",
+      "name": "okexaman",
+      "role": "member"
+    },
+    {
       "date": "2027-01-02T01:21:16Z",
       "type": "left",
       "tag": "#JVR90JY",
@@ -2101,27 +2122,6 @@
       "tag": "#CQCUPGGG",
       "name": "Bjögga",
       "role": "elder"
-    },
-    {
-      "date": "2026-10-06T21:20:38Z",
-      "type": "joined",
-      "tag": "#RV8YCJQRC",
-      "name": "YoKxroo",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-06T09:32:24Z",
-      "type": "joined",
-      "tag": "#GVJCC2V28",
-      "name": "Blondiee",
-      "role": "member"
-    },
-    {
-      "date": "2026-10-06T09:32:24Z",
-      "type": "joined",
-      "tag": "#2JRJY2LQR",
-      "name": "skogsankan",
-      "role": "member"
     }
   ]
 }

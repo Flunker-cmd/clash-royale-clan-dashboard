@@ -432,7 +432,7 @@
       }
     },
     "2": {
-      "updated": "2027-01-02T01:21:16Z",
+      "updated": "2027-01-02T07:58:50Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -441,6 +441,11 @@
         },
         "#URGGLLCQ9": {
           "name": "Ghost 2.0",
+          "base": 0,
+          "decks": 0
+        },
+        "#V8C22RQR2": {
+          "name": "tigge",
           "base": 0,
           "decks": 0
         },
@@ -604,6 +609,11 @@
           "base": 0,
           "decks": 0
         },
+        "#229RPYCUR8": {
+          "name": "Flakaloy",
+          "base": 0,
+          "decks": 0
+        },
         "#JVR90JY": {
           "name": "Mr.HamiD",
           "base": 0,
@@ -673,11 +683,6 @@
           "name": "baby yoda",
           "base": 1,
           "decks": 2
-        },
-        "#GYJVQYR": {
-          "name": "Adam",
-          "base": 4,
-          "decks": 0
         },
         "#CVGCRRCR2": {
           "name": "Nnea",
@@ -801,6 +806,11 @@
         },
         "#8LUY80VVG": {
           "name": "fritzl",
+          "base": 4,
+          "decks": 4
+        },
+        "#GYJVQYR": {
+          "name": "Adam",
           "base": 4,
           "decks": 4
         },

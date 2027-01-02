@@ -432,7 +432,7 @@
       }
     },
     "2": {
-      "updated": "2027-01-01T20:08:15Z",
+      "updated": "2027-01-02T01:21:16Z",
       "players": {
         "#Q8GPGGRLG": {
           "name": "oe4838",
@@ -629,11 +629,6 @@
           "base": 0,
           "decks": 0
         },
-        "#QJ920VG2C": {
-          "name": "isak",
-          "base": 0,
-          "decks": 0
-        },
         "#P8LVYR8J": {
           "name": "Edin",
           "base": 0,
@@ -653,6 +648,11 @@
           "name": "Makka Pakka",
           "base": 1,
           "decks": 0
+        },
+        "#QJ920VG2C": {
+          "name": "isak",
+          "base": 0,
+          "decks": 2
         },
         "#CJLPGJ2CY": {
           "name": "BRUNO",
@@ -674,11 +674,6 @@
           "base": 1,
           "decks": 2
         },
-        "#PLPR0UPC9": {
-          "name": "luckzter",
-          "base": 4,
-          "decks": 0
-        },
         "#GYJVQYR": {
           "name": "Adam",
           "base": 4,
@@ -692,16 +687,6 @@
         "#CVYL9CR92": {
           "name": "A19",
           "base": 3,
-          "decks": 2
-        },
-        "#P0CV8LUY": {
-          "name": "Gideon",
-          "base": 4,
-          "decks": 0
-        },
-        "#PVCVQYJ0": {
-          "name": "Lexagon",
-          "base": 4,
           "decks": 2
         },
         "#VGPYCR0JG": {
@@ -744,6 +729,11 @@
           "base": 4,
           "decks": 4
         },
+        "#PLPR0UPC9": {
+          "name": "luckzter",
+          "base": 4,
+          "decks": 4
+        },
         "#U2YJV2R2G": {
           "name": "Hejhadi1",
           "base": 4,
@@ -756,6 +746,11 @@
         },
         "#YU8QVPQQ2": {
           "name": "BIGBODY",
+          "base": 4,
+          "decks": 4
+        },
+        "#PVCVQYJ0": {
+          "name": "Lexagon",
           "base": 4,
           "decks": 4
         },
@@ -836,6 +831,11 @@
         },
         "#JYRJ8QU8": {
           "name": "Jonte",
+          "base": 4,
+          "decks": 4
+        },
+        "#P0CV8LUY": {
+          "name": "Gideon",
           "base": 4,
           "decks": 4
         },

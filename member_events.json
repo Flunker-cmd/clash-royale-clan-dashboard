@@ -2,6 +2,13 @@
   "trackingSince": "2026-09-19T15:58:31Z",
   "events": [
     {
+      "date": "2027-01-02T15:32:47Z",
+      "type": "joined",
+      "tag": "#VCYYJV008",
+      "name": "Xander",
+      "role": "member"
+    },
+    {
       "date": "2027-01-02T07:58:50Z",
       "type": "joined",
       "tag": "#229RPYCUR8",
@@ -2115,13 +2122,6 @@
       "tag": "#UUGUL0JJR",
       "name": "Padlarn",
       "role": "member"
-    },
-    {
-      "date": "2026-10-08T14:08:57Z",
-      "type": "left",
-      "tag": "#CQCUPGGG",
-      "name": "Bjögga",
-      "role": "elder"
     }
   ]
 }
